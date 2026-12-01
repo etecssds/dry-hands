@@ -155,8 +155,7 @@ func receber_cura(vidaAdicional: int, fomeAdicional:int):
 	fome = min(fome + fomeAdicional, 5)
 	vida = min(vida + vidaAdicional, 5)
 
-	print("Fome:", fome)
-	print("Vida:", vida)
+	print("Fome:", fome, "; Vida:", vida)
 
 	if vida > vida_anterior:
 		atualizar_interface()

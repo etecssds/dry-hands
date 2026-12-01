@@ -2,13 +2,11 @@ class_name Level1
 extends BaseLevel
 
 
-
-
 func _on_intro_area_body_exited(body: Node2D) -> void:
 	if body.is_in_group("character"):
 		open_dialog("res://ui/dialog/dialogs/intro.json")
 		$introArea.queue_free()
-		
+
 
 func _on_sofrimento_area_body_entered(body: Node2D) -> void:
 	if body.is_in_group("character"):

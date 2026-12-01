@@ -1,6 +1,8 @@
 class_name BaseLevel
 extends Node2D
 
+const TILE_SIZE: float = 16.0
+
 @export_category("Dialog")
 
 @onready var DialogLayer: CanvasLayer = $DialogLayer

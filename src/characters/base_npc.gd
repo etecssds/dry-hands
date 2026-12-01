@@ -1,7 +1,5 @@
 extends CharacterBody2D
 
-const TILE_SIZE: int = 16
-
 @export var move_speed: float = 0.33
 @export var player_node: CharacterBody2D = null
 
@@ -10,38 +8,39 @@ const TILE_SIZE: int = 16
 var _moving: bool = false
 
 
-func _ready() -> void:
-	if player_node:
-		player_node.player_did_a_move.connect(_move_ai)
-	
-	_animation.play("idle_up")
-	_animation.stop()
+#func _ready() -> void:
+	#if player_node:
+		#player_node.player_did_a_move.connect(_move)
+
+func _physics_process(_delta: float) -> void:
+	_move()
 
 
-func _move_ai() -> void:
-	if _moving:
-		return
-		
-	var target_y = player_node.global_position.y - TILE_SIZE
+func _move() -> void:
+	var pos_y: float = self.global_position.y
+	var player_y: float = player_node.global_position.y
+	var target: float = player_y - BaseLevel.TILE_SIZE
 	
-	if global_position.y == target_y:
-		_not_moving()
+	if not _moving and player_node.direction != Vector2.UP:
+		_animation.play("idle_up")
+	
+	if _moving or player_y > pos_y:
 		return
 		
-	if target_y < global_position.y:
-		var go_to_pos = Vector2(global_position.x, target_y)
+		
+		
+	if target < pos_y:
 		_moving = true
 		
-		# Toca a animação de andar
-		_animation.play("walk_up")
+		var go_to: Vector2 = Vector2(global_position.x, target)
 		
-		var tween = create_tween()
+		var tween: Tween = create_tween()
 		tween.set_process_mode(Tween.TWEEN_PROCESS_PHYSICS)
-		tween.tween_property(self, "global_position", go_to_pos, move_speed)
+		tween.tween_property(self, "global_position", go_to, move_speed)
 		tween.tween_callback(_not_moving)
+		
+		_animation.play("walk_up")
 
 
 func _not_moving() -> void:
 	_moving = false
-	_animation.play("idle_up")
-	_animation.stop()

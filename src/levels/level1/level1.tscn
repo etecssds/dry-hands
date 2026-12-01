@@ -62,7 +62,7 @@ tracks/2/keys = {
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("Fabiano:_can_move")
+tracks/3/path = NodePath("Fabiano:can_move")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
@@ -114,7 +114,7 @@ tracks/2/keys = {
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("Fabiano:_can_move")
+tracks/3/path = NodePath("Fabiano:can_move")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
@@ -365,7 +365,7 @@ texture = ExtResource("7_5i4kv")
 
 [node name="Fabiano" parent="." unique_id=332047229 instance=ExtResource("4_n5g8f")]
 position = Vector2(8, 424)
-_can_move = false
+can_move = false
 
 [node name="Sprite" parent="Fabiano" index="0" unique_id=204840225]
 texture = ExtResource("5_qugyr")
