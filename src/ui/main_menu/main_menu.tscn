@@ -352,6 +352,7 @@ size_flags_vertical = 8
 layout_mode = 2
 size_flags_horizontal = 8
 size_flags_vertical = 8
+text = "Alpha 0.48"
 label_settings = SubResource("LabelSettings_1may8")
 horizontal_alignment = 2
 vertical_alignment = 2
@@ -417,6 +418,27 @@ texture_hover = ExtResource("13_db6af")
 custom_minimum_size = Vector2(256, 0)
 layout_mode = 2
 size_flags_vertical = 6
+text = "Este jogo foi produzido com o apoio da Etec de São Sebastião.
+Obra original por Graciliano Ramos
+
+Roteiro:
+Samuell Moreira
+Javé Ferreira
+Heitor Marmo
+Danilo Santana
+
+Programação:
+João Sacchi
+Michael Paiva
+Samuell Moreira
+
+Artes visuais:
+Heitor Marmo Nascimento de Andrade
+Matheus Vinnicius Lima
+Yago Tamashiro
+Arthur Amaral
+Danilo Santana
+"
 label_settings = SubResource("LabelSettings_1bnxd")
 horizontal_alignment = 1
 autowrap_mode = 3
