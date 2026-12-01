@@ -2,8 +2,10 @@
 
 [ext_resource type="Script" uid="uid://bj18do4oyqh5f" path="res://levels/level2/level2.gd" id="1_2xai0"]
 [ext_resource type="PackedScene" uid="uid://qkx61gijv3xw" path="res://levels/level2/level_2_map.res" id="2_db1li"]
+[ext_resource type="PackedScene" uid="uid://d4ckc8tqj5o08" path="res://levels/level2/animals/animal.tscn" id="3_1gyy6"]
 [ext_resource type="PackedScene" uid="uid://b0jaggxkwbusd" path="res://characters/base_character.tscn" id="3_2ouyv"]
 [ext_resource type="Texture2D" uid="uid://dy63skkyjtgkl" path="res://assets/characters/fabiano/fabiano.png" id="4_pda5e"]
+[ext_resource type="Texture2D" uid="uid://bnkd6dejt8agb" path="res://assets/animals/cow.png" id="4_tlj67"]
 [ext_resource type="PackedScene" uid="uid://2f1jxqoa2lnp" path="res://ui/missionBoard/mission_board.tscn" id="5_0q4fe"]
 [ext_resource type="PackedScene" uid="uid://pge00srplj6d" path="res://ui/vida/vidaFome.tscn" id="9_gxe0j"]
 [ext_resource type="AudioStream" uid="uid://gb07n6v1slif" path="res://assets/music/level2.ogg" id="10_2xai0"]
@@ -91,6 +93,23 @@ script = ExtResource("1_2xai0")
 
 [node name="Level2Map" parent="." unique_id=809194459 instance=ExtResource("2_db1li")]
 z_index = -2
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=2084845447]
+position = Vector2(328, 216)
+
+[node name="Animal" parent="." unique_id=1944641145 node_paths=PackedStringArray("player_node", "tilemap_layer_node", "target", "visual_path_line2D") instance=ExtResource("3_1gyy6")]
+position = Vector2(320, 152)
+player_node = NodePath("../Fabiano")
+tilemap_layer_node = NodePath("../Level2Map/Rocks")
+target = NodePath("../Marker2D")
+visual_path_line2D = NodePath("../Line2D")
+
+[node name="Sprite2D" parent="Animal" index="0" unique_id=1790476894]
+texture = ExtResource("4_tlj67")
+
+[node name="Line2D" type="Line2D" parent="." unique_id=1563033275]
+position = Vector2(56, -8)
+width = 2.0
 
 [node name="Fabiano" parent="." unique_id=1240929559 instance=ExtResource("3_2ouyv")]
 position = Vector2(-8, -8)
@@ -379,4 +398,6 @@ parameters/looping = true
 [connection signal="body_exited" from="Mission_2_3" to="SceneLayer/MissionBoard" method="_on_mission_2_3_body_exited"]
 [connection signal="body_entered" from="House" to="SceneLayer/MissionBoard" method="_on_house_body_entered"]
 
+[editable path="Level2Map"]
+[editable path="Animal"]
 [editable path="Fabiano"]

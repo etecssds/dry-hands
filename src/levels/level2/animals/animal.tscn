@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://d4ckc8tqj5o08"]
+
+[ext_resource type="Script" uid="uid://batncy0k0m4gc" path="res://levels/level2/animals/animal.gd" id="1_h0avg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h0avg"]
+size = Vector2(16, 16)
+
+[node name="Animal" type="Node2D" unique_id=1944641145]
+script = ExtResource("1_h0avg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1790476894]
+vframes = 2
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1564813932]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1808492902]
+shape = SubResource("RectangleShape2D_h0avg")
+
+[node name="CharacterBody" type="CharacterBody2D" parent="." unique_id=1959295245]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody" unique_id=249857951]
+shape = SubResource("RectangleShape2D_h0avg")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]
