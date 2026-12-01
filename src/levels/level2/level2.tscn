@@ -2,13 +2,18 @@
 
 [ext_resource type="Script" uid="uid://bj18do4oyqh5f" path="res://levels/level2/level2.gd" id="1_2xai0"]
 [ext_resource type="PackedScene" uid="uid://qkx61gijv3xw" path="res://levels/level2/level_2_map.res" id="2_db1li"]
+[ext_resource type="PackedScene" uid="uid://bng8sqtegkgun" path="res://levels/level2/house_map.tscn" id="2_pdiim"]
 [ext_resource type="PackedScene" uid="uid://d4ckc8tqj5o08" path="res://levels/level2/animals/animal.tscn" id="3_1gyy6"]
 [ext_resource type="PackedScene" uid="uid://b0jaggxkwbusd" path="res://characters/base_character.tscn" id="3_2ouyv"]
+[ext_resource type="Texture2D" uid="uid://b3gv7hjy52ey" path="res://assets/characters/svitoria/svitoria.png" id="3_c4nm2"]
+[ext_resource type="FontFile" uid="uid://c4rmkl7snscsp" path="res://assets/fonts/dry-fountain-regular.ttf" id="4_dufva"]
 [ext_resource type="Texture2D" uid="uid://dy63skkyjtgkl" path="res://assets/characters/fabiano/fabiano.png" id="4_pda5e"]
 [ext_resource type="Texture2D" uid="uid://bnkd6dejt8agb" path="res://assets/animals/cow.png" id="4_tlj67"]
 [ext_resource type="PackedScene" uid="uid://2f1jxqoa2lnp" path="res://ui/missionBoard/mission_board.tscn" id="5_0q4fe"]
 [ext_resource type="Texture2D" uid="uid://77ivllmc4806" path="res://assets/animals/pig.png" id="5_evo2f"]
-[ext_resource type="PackedScene" uid="uid://pge00srplj6d" path="res://ui/vida/vidaFome.tscn" id="9_gxe0j"]
+[ext_resource type="Texture2D" uid="uid://bgekf5gkp0kkd" path="res://assets/characters/baleia/baleia.png" id="5_ykrqb"]
+[ext_resource type="Texture2D" uid="uid://dgktdobt5nrf" path="res://assets/characters/crianca2/crianca2.png" id="6_hqtow"]
+[ext_resource type="Texture2D" uid="uid://da5xiq2p43jwo" path="res://assets/characters/crianca1/crianca1.png" id="7_pdiim"]
 [ext_resource type="AudioStream" uid="uid://gb07n6v1slif" path="res://assets/music/level2.ogg" id="10_2xai0"]
 [ext_resource type="PackedScene" uid="uid://cprc8snmswyeh" path="res://ui/inventory_sistem/inventoryUI.tscn" id="10_ubl52"]
 [ext_resource type="Texture2D" uid="uid://dyb707nggicf4" path="res://assets/home_things/casa.png" id="10_yrnt5"]
@@ -18,6 +23,151 @@
 [ext_resource type="Texture2D" uid="uid://cpahbooav31wm" path="res://assets/home_things/cerca.png" id="12_h2q84"]
 [ext_resource type="Texture2D" uid="uid://57va5acqgpg8" path="res://assets/ui/mobile_controls/acao.png" id="12_xdwvg"]
 [ext_resource type="Texture2D" uid="uid://dd18oq5hpsjbh" path="res://assets/ui/mobile_controls/pause.png" id="13_kqusp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ckswc"]
+size = Vector2(16, 14)
+
+[sub_resource type="Animation" id="Animation_6srhi"]
+length = 0.001
+step = 0.125
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_q7oe6"]
+resource_name = "idle_down"
+length = 2.000016726271808
+loop_mode = 1
+step = 0.16666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [1, 1]
+}
+
+[sub_resource type="Animation" id="Animation_ki1ad"]
+resource_name = "idle_side"
+length = 2.000016726271808
+loop_mode = 1
+step = 0.16666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [7, 7]
+}
+
+[sub_resource type="Animation" id="Animation_h57l8"]
+resource_name = "idle_up"
+length = 2.000016726271808
+loop_mode = 1
+step = 0.16666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [4, 4]
+}
+
+[sub_resource type="Animation" id="Animation_pcgsk"]
+resource_name = "walk_down"
+length = 0.6666667
+loop_mode = 1
+step = 0.16666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.16666667, 0.33333334, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [2, 1, 0, 1]
+}
+
+[sub_resource type="Animation" id="Animation_6nsjt"]
+resource_name = "walk_side"
+length = 0.6666667
+loop_mode = 1
+step = 0.16666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.16666667, 0.33333334, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [8, 7, 6, 7]
+}
+
+[sub_resource type="Animation" id="Animation_f86ka"]
+resource_name = "walk_up"
+length = 0.6666667
+loop_mode = 1
+step = 0.16666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.16666667, 0.33333334, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [5, 4, 3, 4]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ouxlc"]
+_data = {
+&"RESET": SubResource("Animation_6srhi"),
+&"idle_down": SubResource("Animation_q7oe6"),
+&"idle_side": SubResource("Animation_ki1ad"),
+&"idle_up": SubResource("Animation_h57l8"),
+&"walk_down": SubResource("Animation_pcgsk"),
+&"walk_side": SubResource("Animation_6nsjt"),
+&"walk_up": SubResource("Animation_f86ka")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_4mlae"]
+font = ExtResource("4_dufva")
+font_size = 11
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_271se"]
+size = Vector2(31.250002, 44)
 
 [sub_resource type="Animation" id="Animation_aatsp"]
 length = 0.001
@@ -92,6 +242,251 @@ size = Vector2(43, 19)
 [node name="Level2" type="Node2D" unique_id=2116533260]
 script = ExtResource("1_2xai0")
 
+[node name="house" type="Node2D" parent="." unique_id=1437844318]
+position = Vector2(1989, -128)
+
+[node name="HouseMap" parent="house" unique_id=615876251 instance=ExtResource("2_pdiim")]
+
+[node name="SVitoria" type="CharacterBody2D" parent="house" unique_id=1790417474]
+position = Vector2(275, 25)
+rotation = 1.5707964
+
+[node name="Sprite" type="Sprite2D" parent="house/SVitoria" unique_id=1551028505]
+position = Vector2(0, -3)
+texture = ExtResource("3_c4nm2")
+hframes = 3
+vframes = 3
+
+[node name="Collision2" type="CollisionShape2D" parent="house/SVitoria" unique_id=1308534262]
+position = Vector2(1.5099579e-07, -0.9999999)
+rotation = -3.1415925
+shape = SubResource("RectangleShape2D_ckswc")
+
+[node name="RayCast" type="RayCast2D" parent="house/SVitoria" unique_id=480901378]
+target_position = Vector2(0, 16)
+
+[node name="Animation" type="AnimationPlayer" parent="house/SVitoria" unique_id=1353689726]
+libraries/ = SubResource("AnimationLibrary_ouxlc")
+autoplay = &"idle_down"
+
+[node name="pickupLayer" type="CanvasLayer" parent="house/SVitoria" unique_id=562728410]
+visible = false
+
+[node name="Label" type="Label" parent="house/SVitoria/pickupLayer" unique_id=407352415]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -48.5
+offset_top = -26.5
+offset_right = 48.5
+offset_bottom = -3.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Presione \"E\" para coletar"
+label_settings = SubResource("LabelSettings_4mlae")
+
+[node name="SVitoria2" type="CharacterBody2D" parent="house" unique_id=787329672]
+position = Vector2(-2476, 193)
+
+[node name="Sprite" type="Sprite2D" parent="house/SVitoria2" unique_id=1977349180]
+position = Vector2(0, -3)
+texture = ExtResource("3_c4nm2")
+hframes = 3
+vframes = 3
+
+[node name="Collision2" type="CollisionShape2D" parent="house/SVitoria2" unique_id=1233937323]
+position = Vector2(1.5099579e-07, -0.9999999)
+rotation = -3.1415925
+shape = SubResource("RectangleShape2D_ckswc")
+
+[node name="RayCast" type="RayCast2D" parent="house/SVitoria2" unique_id=1119766156]
+target_position = Vector2(0, 16)
+
+[node name="Animation" type="AnimationPlayer" parent="house/SVitoria2" unique_id=347901220]
+libraries/ = SubResource("AnimationLibrary_ouxlc")
+autoplay = &"idle_down"
+
+[node name="pickupLayer" type="CanvasLayer" parent="house/SVitoria2" unique_id=486636599]
+visible = false
+
+[node name="Label" type="Label" parent="house/SVitoria2/pickupLayer" unique_id=1284703422]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -48.5
+offset_top = -26.5
+offset_right = 48.5
+offset_bottom = -3.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Presione \"E\" para coletar"
+label_settings = SubResource("LabelSettings_4mlae")
+
+[node name="Baleia" type="CharacterBody2D" parent="house" unique_id=103265691]
+position = Vector2(8, 8)
+
+[node name="Sprite" type="Sprite2D" parent="house/Baleia" unique_id=2056411494]
+position = Vector2(0, -3)
+texture = ExtResource("5_ykrqb")
+hframes = 3
+vframes = 3
+
+[node name="Collision2" type="CollisionShape2D" parent="house/Baleia" unique_id=730425865]
+position = Vector2(1.5099579e-07, -0.9999999)
+rotation = -3.1415925
+shape = SubResource("RectangleShape2D_ckswc")
+
+[node name="RayCast" type="RayCast2D" parent="house/Baleia" unique_id=1872826153]
+target_position = Vector2(0, 16)
+
+[node name="Animation" type="AnimationPlayer" parent="house/Baleia" unique_id=710900221]
+libraries/ = SubResource("AnimationLibrary_ouxlc")
+autoplay = &"idle_down"
+
+[node name="pickupLayer" type="CanvasLayer" parent="house/Baleia" unique_id=304925525]
+visible = false
+
+[node name="Label" type="Label" parent="house/Baleia/pickupLayer" unique_id=940362106]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -48.5
+offset_top = -26.5
+offset_right = 48.5
+offset_bottom = -3.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Presione \"E\" para coletar"
+label_settings = SubResource("LabelSettings_4mlae")
+
+[node name="Crianca2" type="CharacterBody2D" parent="house" unique_id=700670092]
+position = Vector2(9, 23)
+rotation = 3.1415927
+
+[node name="Sprite" type="Sprite2D" parent="house/Crianca2" unique_id=886669587]
+position = Vector2(0, -3)
+texture = ExtResource("6_hqtow")
+hframes = 3
+vframes = 3
+
+[node name="Collision2" type="CollisionShape2D" parent="house/Crianca2" unique_id=1136699183]
+position = Vector2(1.5099579e-07, -0.9999999)
+rotation = -3.1415925
+shape = SubResource("RectangleShape2D_ckswc")
+
+[node name="RayCast" type="RayCast2D" parent="house/Crianca2" unique_id=305446135]
+target_position = Vector2(0, 16)
+
+[node name="Animation" type="AnimationPlayer" parent="house/Crianca2" unique_id=594384034]
+libraries/ = SubResource("AnimationLibrary_ouxlc")
+autoplay = &"idle_down"
+
+[node name="pickupLayer" type="CanvasLayer" parent="house/Crianca2" unique_id=1690587806]
+visible = false
+
+[node name="Label" type="Label" parent="house/Crianca2/pickupLayer" unique_id=669876271]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -48.5
+offset_top = -26.5
+offset_right = 48.5
+offset_bottom = -3.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Presione \"E\" para coletar"
+label_settings = SubResource("LabelSettings_4mlae")
+
+[node name="Crianca1" type="CharacterBody2D" parent="house" unique_id=2081941289]
+position = Vector2(-1947, -16)
+
+[node name="Sprite" type="Sprite2D" parent="house/Crianca1" unique_id=842095814]
+position = Vector2(-8.392334e-05, -1.2874603e-05)
+texture = ExtResource("7_pdiim")
+hframes = 3
+vframes = 3
+
+[node name="Collision2" type="CollisionShape2D" parent="house/Crianca1" unique_id=2040843043]
+position = Vector2(1.5099579e-07, -0.9999999)
+rotation = -3.1415925
+shape = SubResource("RectangleShape2D_ckswc")
+
+[node name="RayCast" type="RayCast2D" parent="house/Crianca1" unique_id=1977134467]
+target_position = Vector2(0, 16)
+
+[node name="Animation" type="AnimationPlayer" parent="house/Crianca1" unique_id=271734986]
+libraries/ = SubResource("AnimationLibrary_ouxlc")
+autoplay = &"idle_down"
+
+[node name="pickupLayer" type="CanvasLayer" parent="house/Crianca1" unique_id=218488769]
+visible = false
+
+[node name="Label" type="Label" parent="house/Crianca1/pickupLayer" unique_id=910334218]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -48.5
+offset_top = -26.5
+offset_right = 48.5
+offset_bottom = -3.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Presione \"E\" para coletar"
+label_settings = SubResource("LabelSettings_4mlae")
+
+[node name="sinha" type="Area2D" parent="house" unique_id=1932053707]
+position = Vector2(275, 25)
+rotation = -3.1415925
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="house/sinha" unique_id=734399194]
+position = Vector2(2.3841858e-07, -3.5762787e-07)
+shape = SubResource("RectangleShape2D_271se")
+
+[node name="sinha2" type="Area2D" parent="house" unique_id=230213702]
+position = Vector2(-2475, 191)
+rotation = -3.1415925
+scale = Vector2(1.1902108, 0.56593543)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="house/sinha2" unique_id=1323532938]
+position = Vector2(2.3841858e-07, -3.5762787e-07)
+shape = SubResource("RectangleShape2D_271se")
+
+[node name="crianca" type="Area2D" parent="house" unique_id=2125125417]
+position = Vector2(10, 22)
+rotation = -3.1415925
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="house/crianca" unique_id=817947048]
+position = Vector2(-7, 1.0000018)
+shape = SubResource("RectangleShape2D_271se")
+
+[node name="crianca1" type="Area2D" parent="house" unique_id=1326097238]
+position = Vector2(-1955, -12.000001)
+rotation = -3.1415925
+scale = Vector2(1.0301208, 0.5792871)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="house/crianca1" unique_id=1512167566]
+position = Vector2(-7, 1.0000018)
+shape = SubResource("RectangleShape2D_271se")
+
+[node name="return" type="Area2D" parent="house" unique_id=309374603]
+position = Vector2(10, 22)
+rotation = -3.1415925
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="house/return" unique_id=1810348072]
+position = Vector2(-149.00003, -205.99998)
+scale = Vector2(-1.4533117, 0.57435775)
+shape = SubResource("RectangleShape2D_271se")
+
 [node name="Level2Map" parent="." unique_id=809194459 instance=ExtResource("2_db1li")]
 z_index = -2
 
@@ -107,10 +502,14 @@ visual_path_line2D = NodePath("../CowLine")
 [node name="Sprite2D" parent="Animals/Cow" index="0" unique_id=1790476894]
 texture = ExtResource("4_tlj67")
 
+[node name="CollisionShape2D" parent="Animals/Cow/Area2D" parent_id_path=PackedInt32Array(1944641145, 1564813932) index="0" unique_id=1808492902]
+scale = Vector2(2, 2)
+
 [node name="CowMarker" type="Marker2D" parent="Animals" unique_id=2084845447]
 position = Vector2(328, 216)
 
 [node name="CowLine" type="Line2D" parent="Animals" unique_id=1563033275]
+visible = false
 position = Vector2(344, 104)
 width = 2.0
 
@@ -124,12 +523,16 @@ visual_path_line2D = NodePath("../CowLine")
 [node name="Sprite2D" parent="Animals/Cow2" index="0" unique_id=1790476894]
 texture = ExtResource("4_tlj67")
 
+[node name="CollisionShape2D" parent="Animals/Cow2/Area2D" parent_id_path=PackedInt32Array(573159359, 1564813932) index="0" unique_id=1808492902]
+scale = Vector2(2, 2)
+
 [node name="CowMarker2" type="Marker2D" parent="Animals" unique_id=1019350113]
 position = Vector2(376, 216)
 
 [node name="CowLine2" type="Line2D" parent="Animals" unique_id=1411097890]
 position = Vector2(344, 104)
 width = 2.0
+default_color = Color(0.049669262, 0.049669262, 0.049669262, 1)
 
 [node name="Cow3" parent="Animals" unique_id=71571613 node_paths=PackedStringArray("player_node", "tilemap_layer_node", "target", "visual_path_line2D") instance=ExtResource("3_1gyy6")]
 position = Vector2(560, 264)
@@ -141,10 +544,17 @@ visual_path_line2D = NodePath("../CowLine")
 [node name="Sprite2D" parent="Animals/Cow3" index="0" unique_id=1790476894]
 texture = ExtResource("4_tlj67")
 
+[node name="CollisionShape2D" parent="Animals/Cow3/Area2D" parent_id_path=PackedInt32Array(71571613, 1564813932) index="0" unique_id=1808492902]
+scale = Vector2(2, 2)
+
+[node name="CollisionShape2D" parent="Animals/Cow3/CharacterBody" parent_id_path=PackedInt32Array(71571613, 1959295245) index="0" unique_id=249857951]
+scale = Vector2(2, 2)
+
 [node name="CowMarker3" type="Marker2D" parent="Animals" unique_id=1240359894]
 position = Vector2(424, 184)
 
 [node name="CowLine3" type="Line2D" parent="Animals" unique_id=2032175242]
+visible = false
 position = Vector2(344, 104)
 width = 2.0
 
@@ -158,10 +568,14 @@ visual_path_line2D = NodePath("../CowLine")
 [node name="Sprite2D" parent="Animals/Cow4" index="0" unique_id=1790476894]
 texture = ExtResource("4_tlj67")
 
+[node name="CollisionShape2D" parent="Animals/Cow4/Area2D" parent_id_path=PackedInt32Array(1226305515, 1564813932) index="0" unique_id=1808492902]
+scale = Vector2(2, 2)
+
 [node name="CowMarker4" type="Marker2D" parent="Animals" unique_id=1152433896]
 position = Vector2(440, 120)
 
 [node name="CowLine4" type="Line2D" parent="Animals" unique_id=1185000896]
+visible = false
 position = Vector2(344, 104)
 width = 2.0
 
@@ -174,6 +588,9 @@ visual_path_line2D = NodePath("../CowLine")
 
 [node name="Sprite2D" parent="Animals/Pig" index="0" unique_id=1790476894]
 texture = ExtResource("5_evo2f")
+
+[node name="CollisionShape2D" parent="Animals/Pig/Area2D" parent_id_path=PackedInt32Array(613411769, 1564813932) index="0" unique_id=1808492902]
+scale = Vector2(2, 2)
 
 [node name="PigMarker" type="Marker2D" parent="Animals" unique_id=625456652]
 position = Vector2(440, 88)
@@ -192,10 +609,14 @@ visual_path_line2D = NodePath("../CowLine")
 [node name="Sprite2D" parent="Animals/Pig2" index="0" unique_id=1790476894]
 texture = ExtResource("5_evo2f")
 
+[node name="CollisionShape2D" parent="Animals/Pig2/Area2D" parent_id_path=PackedInt32Array(581150385, 1564813932) index="0" unique_id=1808492902]
+scale = Vector2(2, 2)
+
 [node name="PigMarker2" type="Marker2D" parent="Animals" unique_id=822760258]
 position = Vector2(424, 24)
 
 [node name="PigLine2" type="Line2D" parent="Animals" unique_id=533298069]
+visible = false
 position = Vector2(344, 104)
 width = 2.0
 
@@ -209,10 +630,14 @@ visual_path_line2D = NodePath("../CowLine")
 [node name="Sprite2D" parent="Animals/Pig3" index="0" unique_id=1790476894]
 texture = ExtResource("5_evo2f")
 
+[node name="CollisionShape2D" parent="Animals/Pig3/Area2D" parent_id_path=PackedInt32Array(994258904, 1564813932) index="0" unique_id=1808492902]
+scale = Vector2(2, 2)
+
 [node name="PigMarker3" type="Marker2D" parent="Animals" unique_id=988261446]
 position = Vector2(376, -8)
 
 [node name="PigLine3" type="Line2D" parent="Animals" unique_id=1291244887]
+visible = false
 position = Vector2(344, 104)
 width = 2.0
 
@@ -226,10 +651,14 @@ visual_path_line2D = NodePath("../CowLine")
 [node name="Sprite2D" parent="Animals/Pig4" index="0" unique_id=1790476894]
 texture = ExtResource("5_evo2f")
 
+[node name="CollisionShape2D" parent="Animals/Pig4/Area2D" parent_id_path=PackedInt32Array(289577929, 1564813932) index="0" unique_id=1808492902]
+scale = Vector2(2, 2)
+
 [node name="PigMarker4" type="Marker2D" parent="Animals" unique_id=297896042]
 position = Vector2(328, -8)
 
 [node name="PigLine4" type="Line2D" parent="Animals" unique_id=943225492]
+visible = false
 position = Vector2(344, 104)
 width = 2.0
 
@@ -255,10 +684,8 @@ layer = 3
 
 [node name="MissionBoard" parent="SceneLayer" unique_id=679219356 instance=ExtResource("5_0q4fe")]
 
-[node name="VidaSistem" parent="SceneLayer" unique_id=1415249422 instance=ExtResource("9_gxe0j")]
-visibility_layer = 1
-
 [node name="InventoryUi" parent="SceneLayer" unique_id=1280498151 instance=ExtResource("10_ubl52")]
+visible = false
 offset_left = 1.0
 offset_top = -1.0
 offset_right = 1.0
@@ -506,6 +933,16 @@ autoplay = true
 bus = &"music"
 parameters/looping = true
 
+[connection signal="body_entered" from="house/sinha" to="." method="_on_sinha_body_entered"]
+[connection signal="body_exited" from="house/sinha" to="." method="_on_sinha_body_exited"]
+[connection signal="body_entered" from="house/sinha2" to="." method="_on_sinha_2_body_entered"]
+[connection signal="body_exited" from="house/sinha2" to="." method="_on_sinha_2_body_exited"]
+[connection signal="body_entered" from="house/crianca" to="." method="_on_crianca_body_entered"]
+[connection signal="body_exited" from="house/crianca" to="." method="_on_crianca_body_exited"]
+[connection signal="body_entered" from="house/crianca1" to="." method="_on_crianca_1_body_entered"]
+[connection signal="body_exited" from="house/crianca1" to="." method="_on_crianca_1_body_exited"]
+[connection signal="body_entered" from="house/return" to="." method="_on_return_body_entered"]
+[connection signal="body_exited" from="house/return" to="." method="_on_return_body_exited"]
 [connection signal="body_entered" from="Mission_1_1" to="SceneLayer/MissionBoard" method="_on_mission_1_1_body_entered"]
 [connection signal="body_exited" from="Mission_1_1" to="SceneLayer/MissionBoard" method="_on_mission_1_1_body_exited"]
 [connection signal="body_entered" from="Mission_1_2" to="SceneLayer/MissionBoard" method="_on_mission_1_2_body_entered"]

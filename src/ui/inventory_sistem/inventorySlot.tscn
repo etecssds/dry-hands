@@ -7,7 +7,9 @@
 [ext_resource type="FontFile" uid="uid://b8qgf1i35ufaw" path="res://assets/fonts/dry-fountain-bold.ttf" id="4_awu2c"]
 [ext_resource type="FontFile" uid="uid://d3jvo6qsud148" path="res://assets/fonts/Pixuf.ttf" id="5_jcmyd"]
 [ext_resource type="FontFile" uid="uid://c4rmkl7snscsp" path="res://assets/fonts/dry-fountain-regular.ttf" id="6_dkbqp"]
+[ext_resource type="AudioStream" uid="uid://qwhdqr1f47oj" path="res://assets/sounds/click1.wav" id="8_jcmyd"]
 [ext_resource type="AudioStream" uid="uid://bxsk6n4xw2bda" path="res://assets/sounds/click2.mp3" id="8_xarr1"]
+[ext_resource type="AudioStream" uid="uid://c1b5vty8islwy" path="res://assets/sounds/click3.ogg" id="10_dkbqp"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_lo6bu"]
 font = ExtResource("4_awu2c")
@@ -180,6 +182,13 @@ RichTextLabel/font_sizes/normal_font_size = 10
 RichTextLabel/fonts/bold_font = ExtResource("4_awu2c")
 RichTextLabel/fonts/normal_font = ExtResource("6_dkbqp")
 
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_h2q84"]
+random_pitch = 1.0717734
+streams_count = 3
+stream_0/stream = ExtResource("8_jcmyd")
+stream_1/stream = ExtResource("8_xarr1")
+stream_2/stream = ExtResource("10_dkbqp")
+
 [node name="InventorySlot" type="Control" unique_id=1826707204]
 custom_minimum_size = Vector2(24, 24)
 custom_maximum_size = Vector2(24, 24)
@@ -307,9 +316,10 @@ theme_override_fonts/font = ExtResource("6_dkbqp")
 theme_override_font_sizes/font_size = 10
 text = "drop"
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2094854574]
-stream = ExtResource("8_xarr1")
+[node name="click" type="AudioStreamPlayer" parent="." unique_id=2094854574]
+stream = SubResource("AudioStreamRandomizer_h2q84")
 volume_db = -15.0
+bus = &"sound"
 
 [connection signal="mouse_entered" from="itemButton" to="." method="_on_item_button_mouse_entered"]
 [connection signal="mouse_exited" from="itemButton" to="." method="_on_item_button_mouse_exited"]

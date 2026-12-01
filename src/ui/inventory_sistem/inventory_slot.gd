@@ -8,8 +8,7 @@ extends Control
 @onready var detailEffect: Label = $detailPanel/itemEffect
 @onready var usagePanel: ColorRect = $usagePanel
 @onready var buttonTexture: TextureButton = $itemButton
-@onready var audioPlayer: AudioStreamPlayer = $AudioStreamPlayer
-
+@onready var audioPlayer: AudioStreamPlayer = $click
 var item = null
 
 func _on_item_button_pressed() -> void:

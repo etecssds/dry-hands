@@ -6,9 +6,9 @@
 		"next": "1"
 	},
 	"1": {
-		"title": "Sinhá Vitória",
+		"title": "Criança",
 		"dialog": "Ela parece cansada. Espero que não seja nada grave.",
-		"faceSet": "res://assets/characters/svitoria/svitoria_icon.png",
+		"faceSet": "res://assets/characters/crianca2/crianca2_icon.png",
 		"next": "end"
 	}
 }

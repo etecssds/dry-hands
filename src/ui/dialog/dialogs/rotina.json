@@ -6,9 +6,9 @@
 		"next": "1"
 	},
 	"1": {
-		"title": "Sinhá Vitória",
+		"title": "Criança",
 		"dialog": "Pelo menos agora temos onde morar e o que comer.",
-		"faceSet": "res://assets/characters/svitoria/svitoria_icon.png",
+		"faceSet": "res://assets/characters/crianca1/crianca1_icon.png",
 		"next": "end"
 	},
 	
