@@ -3,13 +3,16 @@ extends Control
 
 @export_category("Objects")
 @export var _version: StringName = "res://ui/main_menu/version.txt"
+@export var _credits: StringName = "res://ui/main_menu/credits.txt"
 
 @onready var VersionLabel: Label = $Footer/Version
+@onready var CreditsLabel: Label = $Credits/VBoxContainer/Credits
 @onready var audioPlayer: AudioStreamPlayer = $click
 
 
 func _ready() -> void:
 	VersionLabel.text = "Versão " + FileAccess.get_file_as_string(_version).strip_edges()
+	CreditsLabel.text = FileAccess.get_file_as_string(_credits).strip_edges()
 	$LogoMenuVBox/ButtonsContainer/Buttons/Play.grab_focus()
 
 
