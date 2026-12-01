@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://dy63skkyjtgkl" path="res://assets/characters/fabiano/fabiano.png" id="4_pda5e"]
 [ext_resource type="Texture2D" uid="uid://bnkd6dejt8agb" path="res://assets/animals/cow.png" id="4_tlj67"]
 [ext_resource type="PackedScene" uid="uid://2f1jxqoa2lnp" path="res://ui/missionBoard/mission_board.tscn" id="5_0q4fe"]
+[ext_resource type="Texture2D" uid="uid://77ivllmc4806" path="res://assets/animals/pig.png" id="5_evo2f"]
 [ext_resource type="PackedScene" uid="uid://pge00srplj6d" path="res://ui/vida/vidaFome.tscn" id="9_gxe0j"]
 [ext_resource type="AudioStream" uid="uid://gb07n6v1slif" path="res://assets/music/level2.ogg" id="10_2xai0"]
 [ext_resource type="PackedScene" uid="uid://cprc8snmswyeh" path="res://ui/inventory_sistem/inventoryUI.tscn" id="10_ubl52"]
@@ -94,21 +95,142 @@ script = ExtResource("1_2xai0")
 [node name="Level2Map" parent="." unique_id=809194459 instance=ExtResource("2_db1li")]
 z_index = -2
 
-[node name="Marker2D" type="Marker2D" parent="." unique_id=2084845447]
-position = Vector2(328, 216)
+[node name="Animals" type="Node2D" parent="." unique_id=1339465167]
 
-[node name="Animal" parent="." unique_id=1944641145 node_paths=PackedStringArray("player_node", "tilemap_layer_node", "target", "visual_path_line2D") instance=ExtResource("3_1gyy6")]
-position = Vector2(320, 152)
-player_node = NodePath("../Fabiano")
-tilemap_layer_node = NodePath("../Level2Map/Rocks")
-target = NodePath("../Marker2D")
-visual_path_line2D = NodePath("../Line2D")
+[node name="Cow" parent="Animals" unique_id=1944641145 node_paths=PackedStringArray("player_node", "tilemap_layer_node", "target", "visual_path_line2D") instance=ExtResource("3_1gyy6")]
+position = Vector2(-128, -40)
+player_node = NodePath("../../Fabiano")
+tilemap_layer_node = NodePath("../../Level2Map/Rocks")
+target = NodePath("../CowMarker")
+visual_path_line2D = NodePath("../CowLine")
 
-[node name="Sprite2D" parent="Animal" index="0" unique_id=1790476894]
+[node name="Sprite2D" parent="Animals/Cow" index="0" unique_id=1790476894]
 texture = ExtResource("4_tlj67")
 
-[node name="Line2D" type="Line2D" parent="." unique_id=1563033275]
-position = Vector2(56, -8)
+[node name="CowMarker" type="Marker2D" parent="Animals" unique_id=2084845447]
+position = Vector2(328, 216)
+
+[node name="CowLine" type="Line2D" parent="Animals" unique_id=1563033275]
+position = Vector2(344, 104)
+width = 2.0
+
+[node name="Cow2" parent="Animals" unique_id=573159359 node_paths=PackedStringArray("player_node", "tilemap_layer_node", "target", "visual_path_line2D") instance=ExtResource("3_1gyy6")]
+position = Vector2(288, -104)
+player_node = NodePath("../../Fabiano")
+tilemap_layer_node = NodePath("../../Level2Map/Rocks")
+target = NodePath("../CowMarker")
+visual_path_line2D = NodePath("../CowLine")
+
+[node name="Sprite2D" parent="Animals/Cow2" index="0" unique_id=1790476894]
+texture = ExtResource("4_tlj67")
+
+[node name="CowMarker2" type="Marker2D" parent="Animals" unique_id=1019350113]
+position = Vector2(376, 216)
+
+[node name="CowLine2" type="Line2D" parent="Animals" unique_id=1411097890]
+position = Vector2(344, 104)
+width = 2.0
+
+[node name="Cow3" parent="Animals" unique_id=71571613 node_paths=PackedStringArray("player_node", "tilemap_layer_node", "target", "visual_path_line2D") instance=ExtResource("3_1gyy6")]
+position = Vector2(560, 264)
+player_node = NodePath("../../Fabiano")
+tilemap_layer_node = NodePath("../../Level2Map/Rocks")
+target = NodePath("../CowMarker")
+visual_path_line2D = NodePath("../CowLine")
+
+[node name="Sprite2D" parent="Animals/Cow3" index="0" unique_id=1790476894]
+texture = ExtResource("4_tlj67")
+
+[node name="CowMarker3" type="Marker2D" parent="Animals" unique_id=1240359894]
+position = Vector2(424, 184)
+
+[node name="CowLine3" type="Line2D" parent="Animals" unique_id=2032175242]
+position = Vector2(344, 104)
+width = 2.0
+
+[node name="Cow4" parent="Animals" unique_id=1226305515 node_paths=PackedStringArray("player_node", "tilemap_layer_node", "target", "visual_path_line2D") instance=ExtResource("3_1gyy6")]
+position = Vector2(160, 408)
+player_node = NodePath("../../Fabiano")
+tilemap_layer_node = NodePath("../../Level2Map/Rocks")
+target = NodePath("../CowMarker")
+visual_path_line2D = NodePath("../CowLine")
+
+[node name="Sprite2D" parent="Animals/Cow4" index="0" unique_id=1790476894]
+texture = ExtResource("4_tlj67")
+
+[node name="CowMarker4" type="Marker2D" parent="Animals" unique_id=1152433896]
+position = Vector2(440, 120)
+
+[node name="CowLine4" type="Line2D" parent="Animals" unique_id=1185000896]
+position = Vector2(344, 104)
+width = 2.0
+
+[node name="Pig" parent="Animals" unique_id=613411769 node_paths=PackedStringArray("player_node", "tilemap_layer_node", "target", "visual_path_line2D") instance=ExtResource("3_1gyy6")]
+position = Vector2(544, 16)
+player_node = NodePath("../../Fabiano")
+tilemap_layer_node = NodePath("../../Level2Map/Rocks")
+target = NodePath("../CowMarker")
+visual_path_line2D = NodePath("../CowLine")
+
+[node name="Sprite2D" parent="Animals/Pig" index="0" unique_id=1790476894]
+texture = ExtResource("5_evo2f")
+
+[node name="PigMarker" type="Marker2D" parent="Animals" unique_id=625456652]
+position = Vector2(440, 88)
+
+[node name="PigLine" type="Line2D" parent="Animals" unique_id=1608496654]
+position = Vector2(344, 104)
+width = 2.0
+
+[node name="Pig2" parent="Animals" unique_id=581150385 node_paths=PackedStringArray("player_node", "tilemap_layer_node", "target", "visual_path_line2D") instance=ExtResource("3_1gyy6")]
+position = Vector2(-144, 168)
+player_node = NodePath("../../Fabiano")
+tilemap_layer_node = NodePath("../../Level2Map/Rocks")
+target = NodePath("../CowMarker")
+visual_path_line2D = NodePath("../CowLine")
+
+[node name="Sprite2D" parent="Animals/Pig2" index="0" unique_id=1790476894]
+texture = ExtResource("5_evo2f")
+
+[node name="PigMarker2" type="Marker2D" parent="Animals" unique_id=822760258]
+position = Vector2(424, 24)
+
+[node name="PigLine2" type="Line2D" parent="Animals" unique_id=533298069]
+position = Vector2(344, 104)
+width = 2.0
+
+[node name="Pig3" parent="Animals" unique_id=994258904 node_paths=PackedStringArray("player_node", "tilemap_layer_node", "target", "visual_path_line2D") instance=ExtResource("3_1gyy6")]
+position = Vector2(400, 416)
+player_node = NodePath("../../Fabiano")
+tilemap_layer_node = NodePath("../../Level2Map/Rocks")
+target = NodePath("../CowMarker")
+visual_path_line2D = NodePath("../CowLine")
+
+[node name="Sprite2D" parent="Animals/Pig3" index="0" unique_id=1790476894]
+texture = ExtResource("5_evo2f")
+
+[node name="PigMarker3" type="Marker2D" parent="Animals" unique_id=988261446]
+position = Vector2(376, -8)
+
+[node name="PigLine3" type="Line2D" parent="Animals" unique_id=1291244887]
+position = Vector2(344, 104)
+width = 2.0
+
+[node name="Pig4" parent="Animals" unique_id=289577929 node_paths=PackedStringArray("player_node", "tilemap_layer_node", "target", "visual_path_line2D") instance=ExtResource("3_1gyy6")]
+position = Vector2(48, -8)
+player_node = NodePath("../../Fabiano")
+tilemap_layer_node = NodePath("../../Level2Map/Rocks")
+target = NodePath("../CowMarker")
+visual_path_line2D = NodePath("../CowLine")
+
+[node name="Sprite2D" parent="Animals/Pig4" index="0" unique_id=1790476894]
+texture = ExtResource("5_evo2f")
+
+[node name="PigMarker4" type="Marker2D" parent="Animals" unique_id=297896042]
+position = Vector2(328, -8)
+
+[node name="PigLine4" type="Line2D" parent="Animals" unique_id=943225492]
+position = Vector2(344, 104)
 width = 2.0
 
 [node name="Fabiano" parent="." unique_id=1240929559 instance=ExtResource("3_2ouyv")]
@@ -399,5 +521,12 @@ parameters/looping = true
 [connection signal="body_entered" from="House" to="SceneLayer/MissionBoard" method="_on_house_body_entered"]
 
 [editable path="Level2Map"]
-[editable path="Animal"]
+[editable path="Animals/Cow"]
+[editable path="Animals/Cow2"]
+[editable path="Animals/Cow3"]
+[editable path="Animals/Cow4"]
+[editable path="Animals/Pig"]
+[editable path="Animals/Pig2"]
+[editable path="Animals/Pig3"]
+[editable path="Animals/Pig4"]
 [editable path="Fabiano"]
