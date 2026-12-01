@@ -184,5 +184,3 @@ grow_horizontal = 2
 grow_vertical = 2
 text = "Presione \"E\" para coletar"
 label_settings = SubResource("LabelSettings_lo6bu")
-
-[connection signal="player_did_a_move" from="." to="." method="_on_player_did_a_move"]
