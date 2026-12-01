@@ -1,0 +1,184 @@
+[gd_scene format=3 uid="uid://c8e5xlrhjanxd"]
+
+[ext_resource type="Script" uid="uid://dis3dxg3vwgc7" path="res://characters/base_npc.gd" id="1_iu6gu"]
+[ext_resource type="FontFile" uid="uid://c4rmkl7snscsp" path="res://assets/fonts/dry-fountain-regular.ttf" id="2_g4ybm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xeerb"]
+size = Vector2(16, 14)
+
+[sub_resource type="Animation" id="Animation_0rbtg"]
+length = 0.001
+step = 0.125
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_e6n8i"]
+resource_name = "idle_down"
+length = 2.000016726271808
+loop_mode = 1
+step = 0.16666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [0, 1]
+}
+
+[sub_resource type="Animation" id="Animation_2da6j"]
+resource_name = "idle_side"
+length = 2.000016726271808
+loop_mode = 1
+step = 0.16666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [8, 9]
+}
+
+[sub_resource type="Animation" id="Animation_o6hci"]
+resource_name = "idle_up"
+length = 2.000016726271808
+loop_mode = 1
+step = 0.16666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [4, 5]
+}
+
+[sub_resource type="Animation" id="Animation_4lusx"]
+resource_name = "walk_down"
+length = 0.6666667
+loop_mode = 1
+step = 0.16666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.16666667, 0.33333334, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [2, 0, 3, 0]
+}
+
+[sub_resource type="Animation" id="Animation_4mhkj"]
+resource_name = "walk_side"
+length = 0.6666667
+loop_mode = 1
+step = 0.16666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.16666667, 0.33333334, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [10, 8, 11, 8]
+}
+
+[sub_resource type="Animation" id="Animation_ic326"]
+resource_name = "walk_up"
+length = 0.6666667
+loop_mode = 1
+step = 0.16666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.16666667, 0.33333334, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [5, 4, 3, 4]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_iu6gu"]
+_data = {
+&"RESET": SubResource("Animation_0rbtg"),
+&"idle_down": SubResource("Animation_e6n8i"),
+&"idle_side": SubResource("Animation_2da6j"),
+&"idle_up": SubResource("Animation_o6hci"),
+&"walk_down": SubResource("Animation_4lusx"),
+&"walk_side": SubResource("Animation_4mhkj"),
+&"walk_up": SubResource("Animation_ic326")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_lo6bu"]
+font = ExtResource("2_g4ybm")
+font_size = 11
+
+[node name="BaseNPC" type="CharacterBody2D" unique_id=1240929559 groups=["character"]]
+script = ExtResource("1_iu6gu")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=204840225]
+position = Vector2(0, -3)
+hframes = 3
+vframes = 3
+
+[node name="Collision2" type="CollisionShape2D" parent="." unique_id=887703541]
+position = Vector2(1.5099579e-07, -0.9999999)
+rotation = -3.1415925
+shape = SubResource("RectangleShape2D_xeerb")
+
+[node name="RayCast" type="RayCast2D" parent="." unique_id=1865956171]
+target_position = Vector2(0, 16)
+
+[node name="Animation" type="AnimationPlayer" parent="." unique_id=1198727480]
+libraries/ = SubResource("AnimationLibrary_iu6gu")
+autoplay = &"idle_down"
+
+[node name="pickupLayer" type="CanvasLayer" parent="." unique_id=365148536]
+visible = false
+
+[node name="Label" type="Label" parent="pickupLayer" unique_id=1849160400]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -48.5
+offset_top = -26.5
+offset_right = 48.5
+offset_bottom = -3.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Presione \"E\" para coletar"
+label_settings = SubResource("LabelSettings_lo6bu")

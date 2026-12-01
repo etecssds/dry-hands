@@ -2,17 +2,18 @@
 
 [ext_resource type="Script" uid="uid://bj18do4oyqh5f" path="res://levels/level2/level2.gd" id="1_2xai0"]
 [ext_resource type="PackedScene" uid="uid://qkx61gijv3xw" path="res://levels/level2/level_2_map.res" id="2_db1li"]
+[ext_resource type="PackedScene" uid="uid://b0jaggxkwbusd" path="res://characters/base_character.tscn" id="3_2ouyv"]
+[ext_resource type="Texture2D" uid="uid://dy63skkyjtgkl" path="res://assets/characters/fabiano/fabiano.png" id="4_pda5e"]
 [ext_resource type="PackedScene" uid="uid://2f1jxqoa2lnp" path="res://ui/missionBoard/mission_board.tscn" id="5_0q4fe"]
-[ext_resource type="PackedScene" uid="uid://cl2fk5q11iwns" path="res://characters/svitoria/svitoria.tscn" id="6_owuyq"]
 [ext_resource type="PackedScene" uid="uid://pge00srplj6d" path="res://ui/vida/vidaFome.tscn" id="9_gxe0j"]
 [ext_resource type="AudioStream" uid="uid://gb07n6v1slif" path="res://assets/music/level2.ogg" id="10_2xai0"]
 [ext_resource type="PackedScene" uid="uid://cprc8snmswyeh" path="res://ui/inventory_sistem/inventoryUI.tscn" id="10_ubl52"]
 [ext_resource type="Texture2D" uid="uid://dyb707nggicf4" path="res://assets/home_things/casa.png" id="10_yrnt5"]
-[ext_resource type="Texture2D" uid="uid://2ruyrbrhefrc" path="res://assets/mobileIcons/seta.png" id="11_6e0tt"]
+[ext_resource type="Texture2D" uid="uid://2ruyrbrhefrc" path="res://assets/ui/mobile_controls/seta.png" id="11_6e0tt"]
 [ext_resource type="Texture2D" uid="uid://chasu4higvm6c" path="res://assets/home_things/terra arada.png" id="11_fy6x2"]
 [ext_resource type="PackedScene" uid="uid://cm5g7yuqp6ghe" path="res://ui/missionBoard/credit.tscn" id="12_fy6x2"]
-[ext_resource type="Texture2D" uid="uid://57va5acqgpg8" path="res://assets/mobileIcons/acao.png" id="12_xdwvg"]
-[ext_resource type="Texture2D" uid="uid://dd18oq5hpsjbh" path="res://assets/mobileIcons/pause.png" id="13_kqusp"]
+[ext_resource type="Texture2D" uid="uid://57va5acqgpg8" path="res://assets/ui/mobile_controls/acao.png" id="12_xdwvg"]
+[ext_resource type="Texture2D" uid="uid://dd18oq5hpsjbh" path="res://assets/ui/mobile_controls/pause.png" id="13_kqusp"]
 
 [sub_resource type="Animation" id="Animation_aatsp"]
 length = 0.001
@@ -90,14 +91,14 @@ script = ExtResource("1_2xai0")
 [node name="Level2Map" parent="." unique_id=809194459 instance=ExtResource("2_db1li")]
 z_index = -2
 
-[node name="Fabiano" parent="." unique_id=1240929559 instance=ExtResource("6_owuyq")]
-position = Vector2(-22, -12)
+[node name="Fabiano" parent="." unique_id=1240929559 instance=ExtResource("3_2ouyv")]
+position = Vector2(-8, -8)
 
 [node name="Sprite" parent="Fabiano" index="0" unique_id=204840225]
-position = Vector2(0, 0)
+texture = ExtResource("4_pda5e")
 
-[node name="Label" parent="Fabiano/pickupLayer" parent_id_path=PackedInt32Array(1240929559, 365148536) index="0" unique_id=1849160400]
-text = "Presione \"E\" para Interagir"
+[node name="Camera2D" parent="Fabiano" index="2" unique_id=1893731926]
+offset = Vector2(0, 128)
 
 [node name="DialogLayer" type="CanvasLayer" parent="." unique_id=1695856468]
 layer = 2

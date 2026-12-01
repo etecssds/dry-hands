@@ -13,32 +13,32 @@ var items: Dictionary = {
 	"Pao":{
 		"type" = "Consumivel",
 		"effect" = "++ENERGIA",
-		"texture" = load("res://assets/icons_food/bread.png")
+		"texture" = load("res://assets/food/bread.png")
 		},
 	"Farinha de milho":{
 		"type" = "Consumivel",
 		"effect" = "+++ENERGIA",
-		"texture" = load("res://assets/icons_food/corn_flour.png")
+		"texture" = load("res://assets/food/corn_flour.png")
 		},
 	"Agua":{
 		"type" = "Consumivel",
 		"effect" = "++ENERGIA",
-		"texture" = load("res://assets/icons_food/water.png")
+		"texture" = load("res://assets/food/water.png")
 		},
 	"Batata":{
 		"type" = "Consumivel",
 		"effect" = "+ENERGIA",
-		"texture" = load("res://assets/icons_food/potato.png")
+		"texture" = load("res://assets/food/potato.png")
 		},
 	"Mandioca":{
 		"type" = "Consumivel",
 		"effect" = "+ENERGIA",
-		"texture" = load("res://assets/icons_food/mandioca.png")
+		"texture" = load("res://assets/food/mandioca.png")
 		},
 	"Cenoura":{
 		"type" = "Consumivel",
 		"effect" = "+ENERGIA",
-		"texture" = load("res://assets/icons_food/carrot.png")
+		"texture" = load("res://assets/food/carrot.png")
 		}
 	}
 	

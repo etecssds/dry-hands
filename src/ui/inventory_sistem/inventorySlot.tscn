@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://e44itvgqoufb" path="res://ui/inventory_sistem/inventory_slot.gd" id="1_mpedq"]
 [ext_resource type="Texture2D" uid="uid://m77tono7ufay" path="res://assets/ui/frames/hotbar_container.png" id="2_gp2a8"]
 [ext_resource type="Texture2D" uid="uid://cg5cb3i6aa6en" path="res://assets/ui/frames/hot bar selecionada.png" id="2_xarr1"]
-[ext_resource type="Texture2D" uid="uid://bslksjgrkwqow" path="res://assets/icons_food/tapioca_mandioca.png" id="3_mpedq"]
+[ext_resource type="Texture2D" uid="uid://bslksjgrkwqow" path="res://assets/food/tapioca_mandioca.png" id="3_mpedq"]
 [ext_resource type="FontFile" uid="uid://b8qgf1i35ufaw" path="res://assets/fonts/dry-fountain-bold.ttf" id="4_awu2c"]
 [ext_resource type="FontFile" uid="uid://d3jvo6qsud148" path="res://assets/fonts/Pixuf.ttf" id="5_jcmyd"]
 [ext_resource type="FontFile" uid="uid://c4rmkl7snscsp" path="res://assets/fonts/dry-fountain-regular.ttf" id="6_dkbqp"]
