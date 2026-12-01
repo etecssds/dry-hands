@@ -657,7 +657,6 @@ width = 2.0
 
 [node name="Fabiano" parent="." unique_id=1240929559 instance=ExtResource("3_2ouyv")]
 position = Vector2(-8, -8)
-move_speed = 0.1
 
 [node name="Sprite" parent="Fabiano" index="0" unique_id=204840225]
 texture = ExtResource("4_pda5e")

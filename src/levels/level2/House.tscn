@@ -1,6 +1,5 @@
 [gd_scene format=3 uid="uid://cqth2gsx08r63"]
 
-[ext_resource type="Script" uid="uid://x2ribj13uriu" path="res://levels/level2/house.gd" id="1_ab21a"]
 [ext_resource type="PackedScene" uid="uid://bng8sqtegkgun" path="res://levels/level2/house_map.tscn" id="1_blmbc"]
 [ext_resource type="FontFile" uid="uid://c4rmkl7snscsp" path="res://assets/fonts/dry-fountain-regular.ttf" id="4_ab21a"]
 [ext_resource type="Texture2D" uid="uid://b3gv7hjy52ey" path="res://assets/characters/svitoria/svitoria.png" id="5_bouj5"]
@@ -153,7 +152,6 @@ font_size = 11
 size = Vector2(31.250002, 44)
 
 [node name="House" type="Node2D" unique_id=361923615]
-script = ExtResource("1_ab21a")
 
 [node name="HouseMap" parent="." unique_id=615876251 instance=ExtResource("1_blmbc")]
 
