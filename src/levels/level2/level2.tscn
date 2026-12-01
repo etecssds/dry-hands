@@ -713,6 +713,7 @@ scale = Vector2(2, 2)
 texture_normal = ExtResource("11_6e0tt")
 passby_press = true
 action = "move_down"
+visibility_mode = 1
 
 [node name="Control2" type="Control" parent="MobileControlsLayer/Control" unique_id=1076802974]
 layout_mode = 1
@@ -730,6 +731,7 @@ scale = Vector2(2, 2)
 texture_normal = ExtResource("11_6e0tt")
 passby_press = true
 action = "move_left"
+visibility_mode = 1
 
 [node name="Control3" type="Control" parent="MobileControlsLayer/Control" unique_id=609111856]
 layout_mode = 1
@@ -747,6 +749,7 @@ scale = Vector2(2, 2)
 texture_normal = ExtResource("11_6e0tt")
 passby_press = true
 action = "move_right"
+visibility_mode = 1
 
 [node name="Control4" type="Control" parent="MobileControlsLayer/Control" unique_id=527812710]
 layout_mode = 1
@@ -763,6 +766,7 @@ scale = Vector2(2, 2)
 texture_normal = ExtResource("11_6e0tt")
 passby_press = true
 action = "move_up"
+visibility_mode = 1
 
 [node name="Control5" type="Control" parent="MobileControlsLayer/Control" unique_id=159513584]
 layout_mode = 1
@@ -782,6 +786,7 @@ scale = Vector2(2, 2)
 texture_normal = ExtResource("12_xdwvg")
 passby_press = true
 action = "interact"
+visibility_mode = 1
 
 [node name="Control6" type="Control" parent="MobileControlsLayer/Control" unique_id=1117769025]
 layout_mode = 1
@@ -798,6 +803,7 @@ scale = Vector2(2, 2)
 texture_normal = ExtResource("13_kqusp")
 passby_press = true
 action = "pause"
+visibility_mode = 1
 
 [node name="Cutscene" type="AnimationPlayer" parent="." unique_id=1452212369]
 libraries/ = SubResource("AnimationLibrary_tysf0")
