@@ -3,6 +3,9 @@
 [ext_resource type="Script" uid="uid://bja0bckej0jro" path="res://ui/pause_menu/pause_menu.gd" id="1_b4b0p"]
 [ext_resource type="Theme" uid="uid://bysvkw6b1cmyg" path="res://ui/ui_theme.tres" id="1_c3jo5"]
 [ext_resource type="Texture2D" uid="uid://d1xdeu1wrym1i" path="res://assets/ui/frames/menu_container.png" id="2_c3jo5"]
+[ext_resource type="AudioStream" uid="uid://qwhdqr1f47oj" path="res://assets/sounds/click1.wav" id="4_uraes"]
+[ext_resource type="AudioStream" uid="uid://bxsk6n4xw2bda" path="res://assets/sounds/click2.mp3" id="5_ihaig"]
+[ext_resource type="AudioStream" uid="uid://c1b5vty8islwy" path="res://assets/sounds/click3.ogg" id="6_umsyg"]
 
 [sub_resource type="Animation" id="Animation_s4pem"]
 length = 0.001
@@ -130,6 +133,13 @@ _data = {
 &"fade_out": SubResource("Animation_tf5ef")
 }
 
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_vuqvt"]
+random_pitch = 1.0717734
+streams_count = 3
+stream_0/stream = ExtResource("4_uraes")
+stream_1/stream = ExtResource("5_ihaig")
+stream_2/stream = ExtResource("6_umsyg")
+
 [node name="pause_menu" type="Control" unique_id=1535520492]
 process_mode = 3
 modulate = Color(1, 1, 1, 0)
@@ -209,8 +219,10 @@ text = "Sair"
 process_mode = 3
 libraries/ = SubResource("AnimationLibrary_uuf13")
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=924989235]
+[node name="click" type="AudioStreamPlayer" parent="." unique_id=924989235]
+stream = SubResource("AudioStreamRandomizer_vuqvt")
 volume_db = -5.0
+bus = &"sound"
 
 [connection signal="pressed" from="MenuContainer/VBoxContainer/ResumeButton" to="." method="_on_resume_button_pressed"]
 [connection signal="pressed" from="MenuContainer/VBoxContainer/RestartButton" to="." method="_on_restart_button_pressed"]

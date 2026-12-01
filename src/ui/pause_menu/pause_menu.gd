@@ -2,7 +2,7 @@ class_name PauseMenu
 extends Control
 
 @onready var _PauseMenu: Control = $"."
-@onready var audioPlayer: AudioStreamPlayer = $AudioStreamPlayer
+@onready var audioPlayer: AudioStreamPlayer = $click
 
 func _ready() -> void:
 	$MenuContainer/VBoxContainer/ResumeButton.grab_focus()
@@ -36,27 +36,17 @@ func _on_pause_transition_animation_finished(anim_name: StringName) -> void:
 		resume()
 
 func _on_resume_button_pressed() -> void:
-	sonudSelector()
+	audioPlayer.play()
 	await audioPlayer.finished
 	resume_anim()
 
 func _on_restart_button_pressed() -> void:
-	sonudSelector()
+	audioPlayer.play()
 	await audioPlayer.finished
 	restart()
 
 func _on_exit_button_pressed() -> void:
-	sonudSelector()
+	audioPlayer.play()
 	await audioPlayer.finished
 	resume()
 	get_tree().change_scene_to_file("res://ui/main_menu/main_menu.tscn")
-
-func sonudSelector():
-	var sound: int = randi_range(1,3)
-	if sound == 1:
-		audioPlayer.stream = load("res://assets/sounds/click1.wav")
-	elif sound == 2: 
-		audioPlayer.stream = load("res://assets/sounds/click2.mp3")
-	elif sound == 3:
-		audioPlayer.stream = load("res://assets/sounds/click3.ogg")
-	audioPlayer.play()

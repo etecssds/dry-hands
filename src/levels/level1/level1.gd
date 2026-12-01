@@ -1,6 +1,8 @@
 class_name Level1
 extends BaseLevel
-
+func _ready() -> void:
+	super()
+	GlobalInventory.scene = 1
 
 func _on_intro_area_body_exited(body: Node2D) -> void:
 	if body.is_in_group("character"):

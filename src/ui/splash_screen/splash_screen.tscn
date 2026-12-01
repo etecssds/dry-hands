@@ -147,10 +147,11 @@ color = Color(0.19215687, 0.15686275, 0.12941177, 1)
 libraries/ = SubResource("AnimationLibrary_cum7q")
 autoplay = &"splash"
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1044457630]
+[node name="music" type="AudioStreamPlayer" parent="." unique_id=1044457630]
 stream = ExtResource("4_x5q7k")
 volume_db = -20.0
 autoplay = true
+bus = &"music"
 parameters/looping = true
 
 [connection signal="animation_finished" from="Transition" to="." method="_on_animation_player_animation_finished"]
