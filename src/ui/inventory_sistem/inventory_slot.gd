@@ -43,7 +43,7 @@ func setItem(newItem):
 
 
 func _on_drop_pressed() -> void:
-	sonudSelector()
+	audioPlayer.play()
 	await audioPlayer.finished
 	if item != null:
 		var dropPosition = GlobalInventory.characterNode.global_position
@@ -53,9 +53,9 @@ func _on_drop_pressed() -> void:
 		usagePanel.visible = false
 
 func _on_use_pressed() -> void:
-	sonudSelector()
+	audioPlayer.play()
 	await audioPlayer.finished
-	if item != null and item["effect"] != "":
+	if item != null and item["effect"] != "" and item["type"] =="Consumivel":
 		if item["effect"] == "+ENERGIA":
 			GlobalInventory.vidaFomeNode.receber_cura(1,1)
 		if item["effect"] == "++ENERGIA":
@@ -63,13 +63,3 @@ func _on_use_pressed() -> void:
 		if item["effect"] == "+++ENERGIA":
 			GlobalInventory.vidaFomeNode.receber_cura(2,3)
 		GlobalInventory.remove_item(item)
-
-func sonudSelector():
-	var sound: int = randi_range(1,3)
-	if sound == 1:
-		audioPlayer.stream = load("res://assets/sounds/click1.wav")
-	elif sound == 2: 
-		audioPlayer.stream = load("res://assets/sounds/click2.mp3")
-	elif sound == 3:
-		audioPlayer.stream = load("res://assets/sounds/click3.ogg")
-	audioPlayer.play()

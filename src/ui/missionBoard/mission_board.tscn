@@ -42,7 +42,6 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="level2" type="VBoxContainer" parent="NinePatchRect/ScrollContainer" unique_id=1453484374]
-visible = false
 custom_minimum_size = Vector2(75, -1)
 custom_maximum_size = Vector2(75, -1)
 layout_mode = 2
@@ -50,17 +49,32 @@ offset_transform_enabled = true
 offset_transform_position = Vector2(5, 0)
 
 [node name="mission1" type="RichTextLabel" parent="NinePatchRect/ScrollContainer/level2" unique_id=356619611]
+visible = false
 layout_mode = 2
 theme_override_fonts/normal_font = ExtResource("3_i777i")
-theme_override_font_sizes/normal_font_size = 8
-text = "Missão 2 - Verificar as cercas:  Encontrar pontos danificados nas cercas e avise a familia."
+theme_override_font_sizes/normal_font_size = 10
+text = "Missão 1 - Verifique as cercas:
+Encontrar pontos danificados nas cercas e avise a familia."
 fit_content = true
 
 [node name="mission2" type="RichTextLabel" parent="NinePatchRect/ScrollContainer/level2" unique_id=169193671]
+visible = false
 layout_mode = 2
 theme_override_fonts/normal_font = ExtResource("3_i777i")
-theme_override_font_sizes/normal_font_size = 8
-text = "Missão 2 - Verificar as cercas:  Encontrar pontos danificados nas cercas e avise a familia."
+theme_override_font_sizes/normal_font_size = 10
+text = "Missão 2 - Ajude na plantação:
+ajude a família nos cuidados com a plantação."
+fit_content = true
+
+[node name="mission3" type="RichTextLabel" parent="NinePatchRect/ScrollContainer/level2" unique_id=1102240320]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_fonts/normal_font = ExtResource("3_i777i")
+theme_override_font_sizes/normal_font_size = 10
+text = "Missão 3 – Procure os animais:
+percorra parte da fazenda e verificar se todos os animais estão no lugar."
 fit_content = true
 
 [node name="complete" type="RichTextLabel" parent="NinePatchRect/ScrollContainer/level2" unique_id=1432820047]
@@ -72,6 +86,7 @@ text = "Volte para casa e descance"
 fit_content = true
 
 [node name="level1" type="VBoxContainer" parent="NinePatchRect/ScrollContainer" unique_id=1423356435]
+visible = false
 custom_minimum_size = Vector2(75, -1)
 custom_maximum_size = Vector2(75, -1)
 layout_mode = 2
