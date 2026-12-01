@@ -94,7 +94,6 @@ z_index = -2
 
 [node name="Fabiano" parent="." unique_id=1240929559 instance=ExtResource("3_2ouyv")]
 position = Vector2(-8, -8)
-_move_speed = 0.03
 
 [node name="Sprite" parent="Fabiano" index="0" unique_id=204840225]
 texture = ExtResource("4_pda5e")
@@ -124,10 +123,10 @@ offset_top = -1.0
 offset_right = 1.0
 offset_bottom = -1.0
 
-[node name="MobileControlsLayer" type="CanvasLayer" parent="." unique_id=871025531]
+[node name="MobileControlsLayer" type="CanvasLayer" parent="." unique_id=1712745226]
 layer = 2
 
-[node name="Control" type="Control" parent="MobileControlsLayer" unique_id=1201097123]
+[node name="Control" type="Control" parent="MobileControlsLayer" unique_id=1609886268]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -137,7 +136,7 @@ grow_vertical = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="Control" type="Control" parent="MobileControlsLayer/Control" unique_id=1633497329]
+[node name="Control" type="Control" parent="MobileControlsLayer/Control" unique_id=1644566173]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -146,13 +145,15 @@ offset_top = -40.0
 offset_right = 40.0
 grow_vertical = 0
 
-[node name="Down" type="TouchScreenButton" parent="MobileControlsLayer/Control/Control" unique_id=688315544]
-position = Vector2(40, 32)
+[node name="Down" type="TouchScreenButton" parent="MobileControlsLayer/Control/Control" unique_id=1133931710]
+position = Vector2(80, 24)
 rotation = -3.1415925
+scale = Vector2(2, 2)
 texture_normal = ExtResource("11_6e0tt")
+passby_press = true
 action = "move_down"
 
-[node name="Control2" type="Control" parent="MobileControlsLayer/Control" unique_id=1498351952]
+[node name="Control2" type="Control" parent="MobileControlsLayer/Control" unique_id=1076802974]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -161,13 +162,15 @@ offset_top = -40.0
 offset_right = 40.0
 grow_vertical = 0
 
-[node name="Left" type="TouchScreenButton" parent="MobileControlsLayer/Control/Control2" unique_id=451544389]
-position = Vector2(8, 16)
+[node name="Left" type="TouchScreenButton" parent="MobileControlsLayer/Control/Control2" unique_id=682999969]
+position = Vector2(16, -8)
 rotation = -1.5707964
+scale = Vector2(2, 2)
 texture_normal = ExtResource("11_6e0tt")
+passby_press = true
 action = "move_left"
 
-[node name="Control3" type="Control" parent="MobileControlsLayer/Control" unique_id=192268196]
+[node name="Control3" type="Control" parent="MobileControlsLayer/Control" unique_id=609111856]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -176,13 +179,15 @@ offset_top = -40.0
 offset_right = 40.0
 grow_vertical = 0
 
-[node name="Right" type="TouchScreenButton" parent="MobileControlsLayer/Control/Control3" unique_id=1009429757]
-position = Vector2(56, 0)
+[node name="Right" type="TouchScreenButton" parent="MobileControlsLayer/Control/Control3" unique_id=1392618327]
+position = Vector2(112, -40)
 rotation = 1.5707964
+scale = Vector2(2, 2)
 texture_normal = ExtResource("11_6e0tt")
+passby_press = true
 action = "move_right"
 
-[node name="Control4" type="Control" parent="MobileControlsLayer/Control" unique_id=125971305]
+[node name="Control4" type="Control" parent="MobileControlsLayer/Control" unique_id=527812710]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -191,12 +196,14 @@ offset_top = -40.0
 offset_right = 40.0
 grow_vertical = 0
 
-[node name="Up" type="TouchScreenButton" parent="MobileControlsLayer/Control/Control4" unique_id=954547078]
-position = Vector2(24, -16)
+[node name="Up" type="TouchScreenButton" parent="MobileControlsLayer/Control/Control4" unique_id=721980325]
+position = Vector2(48, -72)
+scale = Vector2(2, 2)
 texture_normal = ExtResource("11_6e0tt")
+passby_press = true
 action = "move_up"
 
-[node name="Control5" type="Control" parent="MobileControlsLayer/Control" unique_id=2089312824]
+[node name="Control5" type="Control" parent="MobileControlsLayer/Control" unique_id=159513584]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
@@ -208,11 +215,14 @@ offset_top = -40.0
 grow_horizontal = 0
 grow_vertical = 0
 
-[node name="Interact" type="TouchScreenButton" parent="MobileControlsLayer/Control/Control5" unique_id=655956269]
+[node name="Interact" type="TouchScreenButton" parent="MobileControlsLayer/Control/Control5" unique_id=722209206]
+position = Vector2(-16, -40)
+scale = Vector2(2, 2)
 texture_normal = ExtResource("12_xdwvg")
+passby_press = true
 action = "interact"
 
-[node name="Control6" type="Control" parent="MobileControlsLayer/Control" unique_id=1094681848]
+[node name="Control6" type="Control" parent="MobileControlsLayer/Control" unique_id=1117769025]
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
@@ -221,9 +231,11 @@ offset_left = -40.0
 offset_bottom = 40.0
 grow_horizontal = 0
 
-[node name="Pause" type="TouchScreenButton" parent="MobileControlsLayer/Control/Control6" unique_id=2085729037]
-position = Vector2(16, 8)
+[node name="Pause" type="TouchScreenButton" parent="MobileControlsLayer/Control/Control6" unique_id=1529427794]
+position = Vector2(0, 8)
+scale = Vector2(2, 2)
 texture_normal = ExtResource("13_kqusp")
+passby_press = true
 action = "pause"
 
 [node name="Cutscene" type="AnimationPlayer" parent="." unique_id=1452212369]
