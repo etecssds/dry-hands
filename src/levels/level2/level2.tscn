@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://2ruyrbrhefrc" path="res://assets/ui/mobile_controls/seta.png" id="11_6e0tt"]
 [ext_resource type="Texture2D" uid="uid://chasu4higvm6c" path="res://assets/home_things/terra arada.png" id="11_fy6x2"]
 [ext_resource type="PackedScene" uid="uid://cm5g7yuqp6ghe" path="res://ui/missionBoard/credit.tscn" id="12_fy6x2"]
+[ext_resource type="Texture2D" uid="uid://cpahbooav31wm" path="res://assets/home_things/cerca.png" id="12_h2q84"]
 [ext_resource type="Texture2D" uid="uid://57va5acqgpg8" path="res://assets/ui/mobile_controls/acao.png" id="12_xdwvg"]
 [ext_resource type="Texture2D" uid="uid://dd18oq5hpsjbh" path="res://assets/ui/mobile_controls/pause.png" id="13_kqusp"]
 
@@ -83,7 +84,7 @@ size = Vector2(36.5, 37.5)
 size = Vector2(50, 20)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_13wuy"]
-size = Vector2(85, 38)
+size = Vector2(43, 19)
 
 [node name="Level2" type="Node2D" unique_id=2116533260]
 script = ExtResource("1_2xai0")
@@ -93,12 +94,16 @@ z_index = -2
 
 [node name="Fabiano" parent="." unique_id=1240929559 instance=ExtResource("3_2ouyv")]
 position = Vector2(-8, -8)
+_move_speed = 0.03
 
 [node name="Sprite" parent="Fabiano" index="0" unique_id=204840225]
 texture = ExtResource("4_pda5e")
 
 [node name="Camera2D" parent="Fabiano" index="2" unique_id=1893731926]
 offset = Vector2(0, 128)
+
+[node name="Label" parent="Fabiano/pickupLayer" parent_id_path=PackedInt32Array(1240929559, 365148536) index="0" unique_id=1849160400]
+text = "Presione \"E\" para interagir"
 
 [node name="DialogLayer" type="CanvasLayer" parent="." unique_id=1695856468]
 layer = 2
@@ -225,9 +230,31 @@ action = "pause"
 libraries/ = SubResource("AnimationLibrary_tysf0")
 
 [node name="casa" type="Sprite2D" parent="." unique_id=1897674155]
+z_index = -1
 position = Vector2(10.75, -251.125)
 scale = Vector2(2.8164063, 2.8164063)
 texture = ExtResource("10_yrnt5")
+
+[node name="cercaConcertada1" type="Sprite2D" parent="." unique_id=2043502939]
+visible = false
+z_index = -1
+position = Vector2(104, -152)
+rotation = 3.1415927
+texture = ExtResource("12_h2q84")
+
+[node name="cercaConcertada2" type="Sprite2D" parent="." unique_id=1111923367]
+visible = false
+z_index = -1
+position = Vector2(152, -296)
+rotation = -1.5707964
+texture = ExtResource("12_h2q84")
+
+[node name="cercaConcertada3" type="Sprite2D" parent="." unique_id=2065252043]
+visible = false
+z_index = -1
+position = Vector2(-136, -344)
+rotation = 3.1415927
+texture = ExtResource("12_h2q84")
 
 [node name="terras_aradas_1" type="Sprite2D" parent="." unique_id=315035479]
 visible = false
@@ -271,58 +298,59 @@ texture = ExtResource("11_fy6x2")
 position = Vector2(-138, -152)
 
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="Mission_1_1" unique_id=740431119]
-position = Vector2(-2, -195)
+position = Vector2(243, -1)
 shape = SubResource("RectangleShape2D_6i67t")
 
 [node name="Mission_1_2" type="Area2D" parent="." unique_id=1294733097]
 position = Vector2(-138, -152)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Mission_1_2" unique_id=1554054071]
-position = Vector2(245, -1)
+position = Vector2(291, -144)
 shape = SubResource("RectangleShape2D_6i67t")
 
 [node name="Mission_1_3" type="Area2D" parent="." unique_id=1845243959]
 position = Vector2(-138, -152)
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="Mission_1_3" unique_id=1975362726]
-position = Vector2(294, -143)
+position = Vector2(3, -193)
 shape = SubResource("RectangleShape2D_6i67t")
 
 [node name="Mission_2_1" type="Area2D" parent="." unique_id=1137492392]
 position = Vector2(6, -153)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Mission_2_1" unique_id=2013576316]
-position = Vector2(-585, 192)
+position = Vector2(-583, 194)
 shape = SubResource("RectangleShape2D_1gegw")
 
 [node name="Mission_2_2" type="Area2D" parent="." unique_id=1521915460]
 position = Vector2(-91, -122)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Mission_2_2" unique_id=1987433010]
-position = Vector2(-567, 241)
+position = Vector2(-565, 241)
 shape = SubResource("RectangleShape2D_1gegw")
 
 [node name="Mission_2_3" type="Area2D" parent="." unique_id=1837985753]
 position = Vector2(98, -185)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Mission_2_3" unique_id=1020097949]
-position = Vector2(-660, 273)
+position = Vector2(-659, 273)
 shape = SubResource("RectangleShape2D_1gegw")
 
 [node name="House" type="Area2D" parent="." unique_id=1716199804]
 position = Vector2(148, -153)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="House" unique_id=1625513628]
-position = Vector2(-141, -24)
+position = Vector2(-187.5, -52)
 shape = SubResource("RectangleShape2D_13wuy")
 
 [node name="credits" parent="." unique_id=1482979907 instance=ExtResource("12_fy6x2")]
 top_level = true
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1483732936]
+[node name="music" type="AudioStreamPlayer" parent="." unique_id=1483732936]
 stream = ExtResource("10_2xai0")
 volume_db = -20.0
 autoplay = true
+bus = &"music"
 parameters/looping = true
 
 [connection signal="body_entered" from="Mission_1_1" to="SceneLayer/MissionBoard" method="_on_mission_1_1_body_entered"]

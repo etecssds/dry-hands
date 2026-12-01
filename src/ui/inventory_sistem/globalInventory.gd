@@ -5,8 +5,8 @@ extends Node
 var vidaFomeNode: Node = null
 var inventory: Array = []
 var characterNode: Node = null
-var Finisher = false
-var change_scene = false
+var Finisher: bool = false
+var scene: int = 1
 
 signal inventoryUpdate
 signal dialogOpened
