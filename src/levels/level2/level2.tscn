@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://dlrstr8m82me7"]
+[gd_scene format=4 uid="uid://dlrstr8m82me7"]
 
 [ext_resource type="Script" uid="uid://bj18do4oyqh5f" path="res://levels/level2/level2.gd" id="1_2xai0"]
 [ext_resource type="PackedScene" uid="uid://qkx61gijv3xw" path="res://levels/level2/level_2_map.res" id="2_db1li"]
@@ -490,6 +490,9 @@ shape = SubResource("RectangleShape2D_271se")
 [node name="Level2Map" parent="." unique_id=809194459 instance=ExtResource("2_db1li")]
 z_index = -2
 
+[node name="Rocks" parent="Level2Map" index="2" unique_id=997121585]
+tile_map_data = PackedByteArray("AAD4/+r/AgAAAAAAAAD4//b/AgAAAAAAADAIAPb/AgAAAAAAADAHAPb/AgAAAAAAAAAGAPb/AAAAAAAAADAFAPb/AgAAAAAAAAAEAPb/AgAAAAAAADADAPb/AgAAAAAAAAACAPb/AgAAAAAAADD+//b/AgAAAAAAADD9//b/AgAAAAAAAAD8//b/AgAAAAAAADD7//b/AgAAAAAAAAD6//b/AgAAAAAAADD5//b/AgAAAAAAAAD3//X/AgAAAAAAAFD3//T/AgAAAAAAAGD3//P/AgAAAAAAAFD3//L/AgAAAAAAAGD3//H/AgAAAAAAAFD3//D/AgAAAAAAAGD3/+//AgAAAAAAAFD3/+7/AgAAAAAAAGD3/+3/AgAAAAAAAFD3/+z/AgAAAAAAAGD3/+v/AgAAAAAAAFD5/+r/AgAAAAAAADD6/+r/AgAAAAAAAAD7/+r/AgAAAAAAADD8/+r/AgAAAAAAAAD9/+r/AgAAAAAAADD+/+r/AgAAAAAAAAD//+r/AgAAAAAAADAAAOr/AgAAAAAAAAABAOr/AgAAAAAAADACAOr/AgAAAAAAAAADAOr/AgAAAAAAADAEAOr/AgAAAAAAAAAFAOr/AgAAAAAAADAGAOr/AgAAAAAAAAAHAOr/AgAAAAAAADAIAOr/AgAAAAAAAAAJAOv/AgAAAAAAAGAJAOz/AgAAAAAAAFAJAO3/AAAAAAAAAGAJAO7/AgAAAAAAAFAJAO//AgAAAAAAAGAJAPD/AgAAAAAAAFAJAPH/AgAAAAAAAGAJAPL/AgAAAAAAAFAJAPP/AgAAAAAAAGAJAPT/AgAAAAAAAFAJAPX/AgAAAAAAAGD3//b/AgAAAAAAAAAJAPb/AgAAAAAAAAAJAOr/AgAAAAAAADD3/+r/AAAAAAAAADDT/wAAAgAAAAAAAADU/wAAAgAAAAAAADDV/wAAAgAAAAAAAADW/wAAAgAAAAAAADDX/wAAAgAAAAAAAADY/wAAAgAAAAAAADDZ/wAAAgAAAAAAAADa/wAAAgAAAAAAADDb/wAAAgAAAAAAAADc/wAAAgAAAAAAADDd/wAAAgAAAAAAAADe/wAAAgAAAAAAADDf/wAAAgAAAAAAAADg/wAAAgAAAAAAADDh/wAAAgAAAAAAAADh/wEAAgAAAAAAAGDh/wIAAgAAAAAAAFDh/wMAAgAAAAAAAGDh/wYAAgAAAAAAAFDh/wcAAgAAAAAAAGDh/wgAAgAAAAAAAFDh/wkAAgAAAAAAADDS/wAAAgAAAAAAADDS/wEAAgAAAAAAAGDS/wIAAgAAAAAAAFDS/wMAAgAAAAAAAGDS/wQAAgAAAAAAAFDS/wUAAgAAAAAAAGDS/wYAAgAAAAAAAFDS/wcAAgAAAAAAAGDS/wgAAgAAAAAAAFDS/wkAAgAAAAAAAADT/wkAAgAAAAAAADDU/wkAAgAAAAAAAADV/wkAAgAAAAAAADDW/wkAAgAAAAAAAADX/wkAAgAAAAAAADDY/wkAAgAAAAAAAADZ/wkAAgAAAAAAADDa/wkAAgAAAAAAAADb/wkAAgAAAAAAADDc/wkAAgAAAAAAAADd/wkAAgAAAAAAADDe/wkAAgAAAAAAAADf/wkAAgAAAAAAADDg/wkAAgAAAAAAAAASAP7/AgAAAAAAADASAP//AgAAAAAAAGASAAAAAgAAAAAAAFASAAsAAgAAAAAAAGASAAwAAgAAAAAAAFASAA0AAgAAAAAAAGAVAP7/AgAAAAAAAAAVAP//AgAAAAAAAFAVAAAAAgAAAAAAAGAVAAsAAgAAAAAAAFAVAAwAAgAAAAAAAGAVAA0AAgAAAAAAAFAYAP7/AgAAAAAAADAYAP//AgAAAAAAAGAYAAAAAgAAAAAAAFAYAAsAAgAAAAAAAGAYAAwAAgAAAAAAAFAYAA0AAgAAAAAAAGAcAAEAAgAAAAAAAGAcAAIAAgAAAAAAAFAcAAMAAgAAAAAAAGAcAAQAAgAAAAAAAFAcAAUAAgAAAAAAAGAcAAYAAgAAAAAAAFAcAAcAAgAAAAAAAGAcAAgAAgAAAAAAAFAcAAkAAgAAAAAAAGAcAAoAAgAAAAAAAFARAP7/AgAAAAAAAAARAA4AAgAAAAAAADASAAEAAgAAAAAAAGASAA4AAgAAAAAAAAATAP7/AgAAAAAAAAATAA4AAgAAAAAAADAUAP7/AgAAAAAAADAUAA4AAgAAAAAAAAAVAAEAAgAAAAAAAFAVAA4AAgAAAAAAADAWAP7/AgAAAAAAADAWAA4AAgAAAAAAAAAXAP7/AgAAAAAAAAAXAA4AAgAAAAAAADAYAAEAAgAAAAAAAGAYAA4AAgAAAAAAAAAZAP7/AgAAAAAAAAAZAAMAAgAAAAAAAAAZAAYAAgAAAAAAADAZAAkAAgAAAAAAAAAZAA4AAgAAAAAAADAaAP//AgAAAAAAADAaAAMAAgAAAAAAADAaAAYAAgAAAAAAAAAaAAkAAgAAAAAAADAaAA0AAgAAAAAAAAAbAAAAAgAAAAAAAAAbAAMAAgAAAAAAAAAbAAYAAgAAAAAAADAbAAkAAgAAAAAAAAAbAAwAAgAAAAAAADAcAAsAAgAAAAAAAGC9/8T/AgAAAAAAAAA/ADUAAgAAAAAAAAA=")
+
 [node name="Animals" type="Node2D" parent="." unique_id=1339465167]
 
 [node name="Cow" parent="Animals" unique_id=1944641145 node_paths=PackedStringArray("player_node", "tilemap_layer_node", "target", "visual_path_line2D") instance=ExtResource("3_1gyy6")]
@@ -509,16 +512,15 @@ scale = Vector2(2, 2)
 position = Vector2(328, 216)
 
 [node name="CowLine" type="Line2D" parent="Animals" unique_id=1563033275]
-visible = false
 position = Vector2(344, 104)
 width = 2.0
 
 [node name="Cow2" parent="Animals" unique_id=573159359 node_paths=PackedStringArray("player_node", "tilemap_layer_node", "target", "visual_path_line2D") instance=ExtResource("3_1gyy6")]
-position = Vector2(288, -104)
+position = Vector2(240, -104)
 player_node = NodePath("../../Fabiano")
 tilemap_layer_node = NodePath("../../Level2Map/Rocks")
-target = NodePath("../CowMarker")
-visual_path_line2D = NodePath("../CowLine")
+target = NodePath("../CowMarker2")
+visual_path_line2D = NodePath("../CowLine2")
 
 [node name="Sprite2D" parent="Animals/Cow2" index="0" unique_id=1790476894]
 texture = ExtResource("4_tlj67")
@@ -532,14 +534,13 @@ position = Vector2(376, 216)
 [node name="CowLine2" type="Line2D" parent="Animals" unique_id=1411097890]
 position = Vector2(344, 104)
 width = 2.0
-default_color = Color(0.049669262, 0.049669262, 0.049669262, 1)
 
 [node name="Cow3" parent="Animals" unique_id=71571613 node_paths=PackedStringArray("player_node", "tilemap_layer_node", "target", "visual_path_line2D") instance=ExtResource("3_1gyy6")]
 position = Vector2(560, 264)
 player_node = NodePath("../../Fabiano")
 tilemap_layer_node = NodePath("../../Level2Map/Rocks")
-target = NodePath("../CowMarker")
-visual_path_line2D = NodePath("../CowLine")
+target = NodePath("../CowMarker3")
+visual_path_line2D = NodePath("../CowLine3")
 
 [node name="Sprite2D" parent="Animals/Cow3" index="0" unique_id=1790476894]
 texture = ExtResource("4_tlj67")
@@ -547,14 +548,10 @@ texture = ExtResource("4_tlj67")
 [node name="CollisionShape2D" parent="Animals/Cow3/Area2D" parent_id_path=PackedInt32Array(71571613, 1564813932) index="0" unique_id=1808492902]
 scale = Vector2(2, 2)
 
-[node name="CollisionShape2D" parent="Animals/Cow3/CharacterBody" parent_id_path=PackedInt32Array(71571613, 1959295245) index="0" unique_id=249857951]
-scale = Vector2(2, 2)
-
 [node name="CowMarker3" type="Marker2D" parent="Animals" unique_id=1240359894]
 position = Vector2(424, 184)
 
 [node name="CowLine3" type="Line2D" parent="Animals" unique_id=2032175242]
-visible = false
 position = Vector2(344, 104)
 width = 2.0
 
@@ -562,8 +559,8 @@ width = 2.0
 position = Vector2(160, 408)
 player_node = NodePath("../../Fabiano")
 tilemap_layer_node = NodePath("../../Level2Map/Rocks")
-target = NodePath("../CowMarker")
-visual_path_line2D = NodePath("../CowLine")
+target = NodePath("../CowMarker4")
+visual_path_line2D = NodePath("../CowLine4")
 
 [node name="Sprite2D" parent="Animals/Cow4" index="0" unique_id=1790476894]
 texture = ExtResource("4_tlj67")
@@ -575,7 +572,6 @@ scale = Vector2(2, 2)
 position = Vector2(440, 120)
 
 [node name="CowLine4" type="Line2D" parent="Animals" unique_id=1185000896]
-visible = false
 position = Vector2(344, 104)
 width = 2.0
 
@@ -583,8 +579,8 @@ width = 2.0
 position = Vector2(544, 16)
 player_node = NodePath("../../Fabiano")
 tilemap_layer_node = NodePath("../../Level2Map/Rocks")
-target = NodePath("../CowMarker")
-visual_path_line2D = NodePath("../CowLine")
+target = NodePath("../PigMarker")
+visual_path_line2D = NodePath("../PigLine")
 
 [node name="Sprite2D" parent="Animals/Pig" index="0" unique_id=1790476894]
 texture = ExtResource("5_evo2f")
@@ -603,8 +599,8 @@ width = 2.0
 position = Vector2(-144, 168)
 player_node = NodePath("../../Fabiano")
 tilemap_layer_node = NodePath("../../Level2Map/Rocks")
-target = NodePath("../CowMarker")
-visual_path_line2D = NodePath("../CowLine")
+target = NodePath("../PigMarker2")
+visual_path_line2D = NodePath("../PigLine2")
 
 [node name="Sprite2D" parent="Animals/Pig2" index="0" unique_id=1790476894]
 texture = ExtResource("5_evo2f")
@@ -616,7 +612,6 @@ scale = Vector2(2, 2)
 position = Vector2(424, 24)
 
 [node name="PigLine2" type="Line2D" parent="Animals" unique_id=533298069]
-visible = false
 position = Vector2(344, 104)
 width = 2.0
 
@@ -624,8 +619,8 @@ width = 2.0
 position = Vector2(400, 416)
 player_node = NodePath("../../Fabiano")
 tilemap_layer_node = NodePath("../../Level2Map/Rocks")
-target = NodePath("../CowMarker")
-visual_path_line2D = NodePath("../CowLine")
+target = NodePath("../PigMarker3")
+visual_path_line2D = NodePath("../PigLine3")
 
 [node name="Sprite2D" parent="Animals/Pig3" index="0" unique_id=1790476894]
 texture = ExtResource("5_evo2f")
@@ -637,7 +632,6 @@ scale = Vector2(2, 2)
 position = Vector2(376, -8)
 
 [node name="PigLine3" type="Line2D" parent="Animals" unique_id=1291244887]
-visible = false
 position = Vector2(344, 104)
 width = 2.0
 
@@ -645,8 +639,8 @@ width = 2.0
 position = Vector2(48, -8)
 player_node = NodePath("../../Fabiano")
 tilemap_layer_node = NodePath("../../Level2Map/Rocks")
-target = NodePath("../CowMarker")
-visual_path_line2D = NodePath("../CowLine")
+target = NodePath("../PigMarker4")
+visual_path_line2D = NodePath("../PigLine4")
 
 [node name="Sprite2D" parent="Animals/Pig4" index="0" unique_id=1790476894]
 texture = ExtResource("5_evo2f")
@@ -658,12 +652,12 @@ scale = Vector2(2, 2)
 position = Vector2(328, -8)
 
 [node name="PigLine4" type="Line2D" parent="Animals" unique_id=943225492]
-visible = false
 position = Vector2(344, 104)
 width = 2.0
 
 [node name="Fabiano" parent="." unique_id=1240929559 instance=ExtResource("3_2ouyv")]
 position = Vector2(-8, -8)
+move_speed = 0.1
 
 [node name="Sprite" parent="Fabiano" index="0" unique_id=204840225]
 texture = ExtResource("4_pda5e")
