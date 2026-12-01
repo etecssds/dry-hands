@@ -17,6 +17,10 @@ boot_splash/bg_color=Color(0.14117648, 0.14117648, 0.14117648, 0)
 boot_splash/show_image=false
 config/icon="uid://be2766cq3on6f"
 
+[audio]
+
+buses/default_bus_layout="res://ui/default_bus_layout.tres"
+
 [autoload]
 
 GlobalInventory="*uid://c4s6b46lh63ha"
