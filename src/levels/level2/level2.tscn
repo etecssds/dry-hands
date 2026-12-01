@@ -576,7 +576,7 @@ position = Vector2(344, 104)
 width = 2.0
 
 [node name="Pig" parent="Animals" unique_id=613411769 node_paths=PackedStringArray("player_node", "tilemap_layer_node", "target", "visual_path_line2D") instance=ExtResource("3_1gyy6")]
-position = Vector2(-8, 264)
+position = Vector2(2664, 416)
 player_node = NodePath("../../Fabiano")
 tilemap_layer_node = NodePath("../../Level2Map/Rocks")
 target = NodePath("../PigMarker")
