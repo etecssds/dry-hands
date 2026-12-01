@@ -2,7 +2,7 @@ extends CharacterBody2D
 class_name BaseCharacter
 
 @export_category("Variables")
-@export var move_speed: float = 0.33
+@export var move_speed: float = 0.2
 @export var can_move: bool = true
 
 @onready var _animation: AnimationPlayer = $Animation

@@ -108,7 +108,7 @@ shadow_offset = Vector2(0, 2)
 
 [sub_resource type="LabelSettings" id="LabelSettings_1bnxd"]
 font = ExtResource("9_bpbph")
-font_size = 9
+font_size = 6
 font_color = Color(0.9137255, 0.84313726, 0.69803923, 1)
 shadow_size = 0
 shadow_color = Color(0.47843137, 0.54901963, 0.5803922, 1)
@@ -314,11 +314,6 @@ layout_mode = 2
 size_flags_vertical = 3
 text = "JOGAR"
 
-[node name="Exit" type="Button" parent="LogoMenuVBox/ButtonsContainer/Buttons" unique_id=908363569]
-layout_mode = 2
-size_flags_vertical = 3
-text = "SAIR"
-
 [node name="Footer" type="VBoxContainer" parent="." unique_id=394728646]
 layout_mode = 1
 anchors_preset = 7
@@ -442,7 +437,6 @@ bus = &"music"
 parameters/looping = true
 
 [connection signal="pressed" from="LogoMenuVBox/ButtonsContainer/Buttons/Play" to="." method="_on_play_pressed"]
-[connection signal="pressed" from="LogoMenuVBox/ButtonsContainer/Buttons/Exit" to="." method="_on_exit_pressed"]
 [connection signal="pressed" from="Footer/Buttons/CreditsButton" to="." method="_on_credits_button_pressed"]
 [connection signal="pressed" from="Footer/Buttons/SettingsButton" to="." method="_on_settings_button_pressed"]
 [connection signal="animation_finished" from="Transition" to="." method="_on_transition_animation_finished"]

@@ -5,13 +5,14 @@ extends Node
 var vidaFomeNode: Node = null
 var inventory: Array = []
 var characterNode: Node = null
-var Finisher: bool = false
 var scene: int = 1
+var animals: int = 0
 
 signal inventoryUpdate
 signal dialogOpened
 signal dialogCLosed
 signal playerDied
+signal Finisher
 
 
 func _ready() -> void:

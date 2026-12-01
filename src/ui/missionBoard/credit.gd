@@ -2,7 +2,9 @@ class_name  Credits
 extends Node2D
 
 
-func _process(_delta: float) -> void:
-	if GlobalInventory.Finisher:
-		$credt_Layer.visible = true
+@onready var animation_player: AnimationPlayer = $AnimationPlayer
+
+
+func _ready() -> void:
+	GlobalInventory.Finisher.connect(func open_credits()->void:animation_player.play("fade_in"))
 	

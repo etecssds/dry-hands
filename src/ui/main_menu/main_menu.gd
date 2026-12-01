@@ -22,11 +22,11 @@ func _on_play_pressed() -> void:
 	get_tree().change_scene_to_file("res://levels/level1/level1.tscn")
 	
 
-func _on_exit_pressed() -> void:
-	audioPlayer.play()
-	await audioPlayer.finished
-	get_tree().quit()
-	
+#func _on_exit_pressed() -> void:
+	#audioPlayer.play()
+	#await audioPlayer.finished
+	#get_tree().quit()
+	#
 
 func _on_credits_button_pressed() -> void:
 	audioPlayer.play()

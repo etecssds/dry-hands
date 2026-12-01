@@ -1,6 +1,7 @@
 extends CharacterBody2D
 
-@export var move_speed: float = 0.33
+@export var move_speed: float = 0.2
+
 @export var player_node: CharacterBody2D = null
 
 @onready var _animation: AnimationPlayer = $Animation

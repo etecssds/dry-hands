@@ -23,11 +23,6 @@ func _input(event: InputEvent) -> void:
 		var _PauseMenuScene: PackedScene = preload("res://ui/pause_menu/pause_menu.tscn")
 		_PauseMenu = _PauseMenuScene.instantiate()
 		PauseMenuLayer.add_child(_PauseMenu)
-		
-	if event.is_action_pressed("inventory"):
-		SceneLayer.visible = !SceneLayer.visible
-	if event.is_action_pressed("enter"):
-		open_dialog()
 
 
 func open_dialog(_jsonDictionary = "res://ui/dialog/dialogs/intro.json"):

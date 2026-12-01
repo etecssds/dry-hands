@@ -35,6 +35,7 @@ func _process(_delta: float) -> void:
 func _move_ai() -> void:
 	if global_position.is_equal_approx(target.global_position):
 		interactable = false
+		GlobalInventory.animals +=1
 		_on_area_2d_body_exited(player_node)
 		return
 	

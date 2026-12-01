@@ -2,6 +2,8 @@ Este jogo foi produzido com o apoio da Etec de São Sebastião.
 Obra original por Graciliano Ramos
 
 Roteiro:
+Samuell Moreira
+Javé Ferreira
 Heitor Marmo
 Danilo Santana
 
@@ -13,4 +15,6 @@ Samuell Moreira
 Artes visuais:
 Heitor Marmo Nascimento de Andrade
 Matheus Vinnicius Lima
-Yago de Souza Tamashiro
+Yago Tamashiro
+Arthur Amaral
+Danilo Santana
