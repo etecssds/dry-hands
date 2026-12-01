@@ -458,6 +458,7 @@ position = Vector2(80, 24)
 rotation = -3.1415925
 scale = Vector2(2, 2)
 texture_normal = ExtResource("11_xc23s")
+passby_press = true
 action = "move_down"
 
 [node name="Control2" type="Control" parent="MobileControlsLayer/Control" unique_id=613500155]
@@ -474,6 +475,7 @@ position = Vector2(16, -8)
 rotation = -1.5707964
 scale = Vector2(2, 2)
 texture_normal = ExtResource("11_xc23s")
+passby_press = true
 action = "move_left"
 
 [node name="Control3" type="Control" parent="MobileControlsLayer/Control" unique_id=2113723361]
@@ -490,6 +492,7 @@ position = Vector2(112, -40)
 rotation = 1.5707964
 scale = Vector2(2, 2)
 texture_normal = ExtResource("11_xc23s")
+passby_press = true
 action = "move_right"
 
 [node name="Control4" type="Control" parent="MobileControlsLayer/Control" unique_id=1965255488]
@@ -505,6 +508,7 @@ grow_vertical = 0
 position = Vector2(48, -72)
 scale = Vector2(2, 2)
 texture_normal = ExtResource("11_xc23s")
+passby_press = true
 action = "move_up"
 
 [node name="Control5" type="Control" parent="MobileControlsLayer/Control" unique_id=27748895]
@@ -523,6 +527,7 @@ grow_vertical = 0
 position = Vector2(-16, -40)
 scale = Vector2(2, 2)
 texture_normal = ExtResource("12_n5g8f")
+passby_press = true
 action = "interact"
 
 [node name="Control6" type="Control" parent="MobileControlsLayer/Control" unique_id=2134626367]
@@ -538,6 +543,7 @@ grow_horizontal = 0
 position = Vector2(0, 8)
 scale = Vector2(2, 2)
 texture_normal = ExtResource("13_qugyr")
+passby_press = true
 action = "pause"
 
 [node name="Cutscene" type="AnimationPlayer" parent="." unique_id=1811687080]
