@@ -125,11 +125,15 @@ grow_vertical = 2
 color = Color(0.68235296, 0.45882353, 0.2901961, 0.64705884)
 
 [node name="LogoMenuVBox" type="VBoxContainer" parent="." unique_id=551464900]
-layout_mode = 0
-offset_left = 8.0
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -152.0
 offset_top = 8.0
-offset_right = 312.0
+offset_right = 152.0
 offset_bottom = 198.0
+grow_horizontal = 2
 size_flags_vertical = 0
 
 [node name="BigLogo" type="TextureRect" parent="LogoMenuVBox" unique_id=707323855]
@@ -199,11 +203,18 @@ size_flags_vertical = 3
 text = "SAIR"
 
 [node name="Footer" type="VBoxContainer" parent="." unique_id=394728646]
-layout_mode = 0
-offset_left = 8.0
-offset_top = 203.0
-offset_right = 312.0
-offset_bottom = 232.0
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -152.0
+offset_top = -37.0
+offset_right = 152.0
+offset_bottom = -8.0
+grow_horizontal = 2
+grow_vertical = 0
 size_flags_vertical = 8
 
 [node name="Buttons" type="HBoxContainer" parent="Footer" unique_id=191918408]
