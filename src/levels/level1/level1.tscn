@@ -435,44 +435,104 @@ offset_bottom = -1.0
 [node name="MobileControlsLayer" type="CanvasLayer" parent="." unique_id=2068808273]
 layer = 2
 
-[node name="TouchScreenButton" type="TouchScreenButton" parent="MobileControlsLayer" unique_id=73928806]
-position = Vector2(40, 232)
-rotation = 3.1415927
+[node name="Control" type="Control" parent="MobileControlsLayer" unique_id=1567299406]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Control" type="Control" parent="MobileControlsLayer/Control" unique_id=1787485005]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -40.0
+offset_right = 40.0
+grow_vertical = 0
+
+[node name="Down" type="TouchScreenButton" parent="MobileControlsLayer/Control/Control" unique_id=73928806]
+position = Vector2(40, 32)
+rotation = -3.1415925
 texture_normal = ExtResource("11_xc23s")
 action = "move_down"
-visibility_mode = 1
 
-[node name="TouchScreenButton2" type="TouchScreenButton" parent="MobileControlsLayer" unique_id=1163542813]
-position = Vector2(8, 216)
+[node name="Control2" type="Control" parent="MobileControlsLayer/Control" unique_id=613500155]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -40.0
+offset_right = 40.0
+grow_vertical = 0
+
+[node name="Left" type="TouchScreenButton" parent="MobileControlsLayer/Control/Control2" unique_id=1163542813]
+position = Vector2(8, 16)
 rotation = -1.5707964
 texture_normal = ExtResource("11_xc23s")
 action = "move_left"
-visibility_mode = 1
 
-[node name="TouchScreenButton3" type="TouchScreenButton" parent="MobileControlsLayer" unique_id=2110485945]
-position = Vector2(24, 184)
-texture_normal = ExtResource("11_xc23s")
-action = "move_up"
-visibility_mode = 1
+[node name="Control3" type="Control" parent="MobileControlsLayer/Control" unique_id=2113723361]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -40.0
+offset_right = 40.0
+grow_vertical = 0
 
-[node name="TouchScreenButton4" type="TouchScreenButton" parent="MobileControlsLayer" unique_id=2144011865]
-position = Vector2(56, 200)
+[node name="Right" type="TouchScreenButton" parent="MobileControlsLayer/Control/Control3" unique_id=2144011865]
+position = Vector2(56, 0)
 rotation = 1.5707964
 texture_normal = ExtResource("11_xc23s")
 action = "move_right"
-visibility_mode = 1
 
-[node name="TouchScreenButton5" type="TouchScreenButton" parent="MobileControlsLayer" unique_id=676369346]
-position = Vector2(280, 200)
+[node name="Control4" type="Control" parent="MobileControlsLayer/Control" unique_id=1965255488]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -40.0
+offset_right = 40.0
+grow_vertical = 0
+
+[node name="Up" type="TouchScreenButton" parent="MobileControlsLayer/Control/Control4" unique_id=2110485945]
+position = Vector2(24, -16)
+texture_normal = ExtResource("11_xc23s")
+action = "move_up"
+
+[node name="Control5" type="Control" parent="MobileControlsLayer/Control" unique_id=27748895]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -40.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="Interact" type="TouchScreenButton" parent="MobileControlsLayer/Control/Control5" unique_id=676369346]
 texture_normal = ExtResource("12_n5g8f")
 action = "interact"
-visibility_mode = 1
 
-[node name="TouchScreenButton6" type="TouchScreenButton" parent="MobileControlsLayer" unique_id=507978580]
-position = Vector2(296, 8)
+[node name="Control6" type="Control" parent="MobileControlsLayer/Control" unique_id=2134626367]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 40.0
+grow_horizontal = 0
+
+[node name="Pause" type="TouchScreenButton" parent="MobileControlsLayer/Control/Control6" unique_id=507978580]
+position = Vector2(16, 8)
 texture_normal = ExtResource("13_qugyr")
 action = "pause"
-visibility_mode = 1
 
 [node name="Cutscene" type="AnimationPlayer" parent="." unique_id=1811687080]
 libraries/ = SubResource("AnimationLibrary_ffx24")
